@@ -1,0 +1,287 @@
+{
+  "dataset": "Essais de vie de roulements IMS 1 et 2 (NASA Prognostics Data Repository)",
+  "baseline_hours": 24.0,
+  "assets": [
+    {
+      "asset_id": "ims2-p1",
+      "name": "Essai 2, palier 1",
+      "outcome": "BPFO",
+      "snapshots": 984,
+      "duration_h": 163.83333333333334,
+      "first_alarm_h_before_end": 54.833333333333336,
+      "first_diagnosis": "BPFO",
+      "first_diagnosis_h_before_end": 65.0,
+      "diagnosis_correct": true,
+      "stage_reached_h_before_end": {
+        "1": 65.0,
+        "2": 65.0,
+        "3": 46.333333333333336,
+        "4": 2.1666666666666665
+      },
+      "alarm_onsets_before_final_24h": 5,
+      "time_in_alarm_before_final_24h": 0.16448152562574495,
+      "diagnoses_before_final_24h": [
+        "BPFO"
+      ]
+    },
+    {
+      "asset_id": "ims2-p2",
+      "name": "Essai 2, palier 2",
+      "outcome": null,
+      "snapshots": 984,
+      "duration_h": 163.83333333333334,
+      "first_alarm_h_before_end": 1.1666666666666667,
+      "first_diagnosis": "BPFO",
+      "first_diagnosis_h_before_end": 1.6666666666666667,
+      "diagnosis_correct": null,
+      "stage_reached_h_before_end": {
+        "1": 1.6666666666666667,
+        "2": 1.6666666666666667,
+        "3": null,
+        "4": null
+      },
+      "alarm_onsets_before_final_24h": 0,
+      "time_in_alarm_before_final_24h": 0.0,
+      "diagnoses_before_final_24h": []
+    },
+    {
+      "asset_id": "ims2-p3",
+      "name": "Essai 2, palier 3",
+      "outcome": null,
+      "snapshots": 984,
+      "duration_h": 163.83333333333334,
+      "first_alarm_h_before_end": null,
+      "first_diagnosis": null,
+      "first_diagnosis_h_before_end": null,
+      "diagnosis_correct": null,
+      "stage_reached_h_before_end": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null
+      },
+      "alarm_onsets_before_final_24h": 0,
+      "time_in_alarm_before_final_24h": 0.0,
+      "diagnoses_before_final_24h": []
+    },
+    {
+      "asset_id": "ims2-p4",
+      "name": "Essai 2, palier 4",
+      "outcome": null,
+      "snapshots": 984,
+      "duration_h": 163.83333333333334,
+      "first_alarm_h_before_end": 1.6666666666666667,
+      "first_diagnosis": "BPFO",
+      "first_diagnosis_h_before_end": 8.833333333333334,
+      "diagnosis_correct": null,
+      "stage_reached_h_before_end": {
+        "1": 8.833333333333334,
+        "2": 8.833333333333334,
+        "3": 2.1666666666666665,
+        "4": null
+      },
+      "alarm_onsets_before_final_24h": 0,
+      "time_in_alarm_before_final_24h": 0.0,
+      "diagnoses_before_final_24h": []
+    },
+    {
+      "asset_id": "ims1-p1",
+      "name": "Essai 1, palier 1",
+      "outcome": null,
+      "snapshots": 2156,
+      "duration_h": 827.5588888888889,
+      "first_alarm_h_before_end": 651.0027777777777,
+      "first_diagnosis": null,
+      "first_diagnosis_h_before_end": null,
+      "diagnosis_correct": null,
+      "stage_reached_h_before_end": {
+        "1": 651.0027777777777,
+        "2": null,
+        "3": null,
+        "4": null
+      },
+      "alarm_onsets_before_final_24h": 3,
+      "time_in_alarm_before_final_24h": 0.0023618327822390174,
+      "diagnoses_before_final_24h": []
+    },
+    {
+      "asset_id": "ims1-p2",
+      "name": "Essai 1, palier 2",
+      "outcome": null,
+      "snapshots": 2156,
+      "duration_h": 827.5588888888889,
+      "first_alarm_h_before_end": 9.873333333333333,
+      "first_diagnosis": null,
+      "first_diagnosis_h_before_end": null,
+      "diagnosis_correct": null,
+      "stage_reached_h_before_end": {
+        "1": 9.873333333333333,
+        "2": null,
+        "3": null,
+        "4": null
+      },
+      "alarm_onsets_before_final_24h": 0,
+      "time_in_alarm_before_final_24h": 0.0,
+      "diagnoses_before_final_24h": []
+    },
+    {
+      "asset_id": "ims1-p3",
+      "name": "Essai 1, palier 3",
+      "outcome": "BPFI",
+      "snapshots": 2156,
+      "duration_h": 827.5588888888889,
+      "first_alarm_h_before_end": 373.39944444444444,
+      "first_diagnosis": "BPFI",
+      "first_diagnosis_h_before_end": 8.54,
+      "diagnosis_correct": true,
+      "stage_reached_h_before_end": {
+        "1": 373.39944444444444,
+        "2": 8.54,
+        "3": 8.54,
+        "4": null
+      },
+      "alarm_onsets_before_final_24h": 65,
+      "time_in_alarm_before_final_24h": 0.20736891828058573,
+      "diagnoses_before_final_24h": []
+    },
+    {
+      "asset_id": "ims1-p4",
+      "name": "Essai 1, palier 4",
+      "outcome": "BSF",
+      "snapshots": 2156,
+      "duration_h": 827.5588888888889,
+      "first_alarm_h_before_end": 602.8033333333333,
+      "first_diagnosis": "BSF",
+      "first_diagnosis_h_before_end": 48.30888888888889,
+      "diagnosis_correct": true,
+      "stage_reached_h_before_end": {
+        "1": 602.8033333333333,
+        "2": 48.30888888888889,
+        "3": null,
+        "4": null
+      },
+      "alarm_onsets_before_final_24h": 30,
+      "time_in_alarm_before_final_24h": 0.27680680207841285,
+      "diagnoses_before_final_24h": [
+        "BSF"
+      ]
+    }
+  ],
+  "rul_experiment": {
+    "asset_id": "ims2-p1",
+    "danger_crossing_h": 161.66666666666666,
+    "alarm_h": 109.0,
+    "rows": [
+      {
+        "hours_before_danger": 48,
+        "fit": "depuis l'alarme",
+        "status": "insufficient",
+        "predicted_h": null,
+        "low_h": null,
+        "high_h": null,
+        "error_h": null
+      },
+      {
+        "hours_before_danger": 48,
+        "fit": "12 derni\u00e8res heures",
+        "status": "estimated",
+        "predicted_h": 38.57926108471037,
+        "low_h": 35.54705004432623,
+        "high_h": 41.7090718134894,
+        "error_h": -9.420738915289633
+      },
+      {
+        "hours_before_danger": 36,
+        "fit": "depuis l'alarme",
+        "status": "estimated",
+        "predicted_h": 9.486348191305296,
+        "low_h": 7.813602042642373,
+        "high_h": 11.717763676207312,
+        "error_h": -26.513651808694704
+      },
+      {
+        "hours_before_danger": 36,
+        "fit": "12 derni\u00e8res heures",
+        "status": "estimated",
+        "predicted_h": 8.982423095853818,
+        "low_h": 6.51827296069942,
+        "high_h": 12.741645228450182,
+        "error_h": -27.017576904146182
+      },
+      {
+        "hours_before_danger": 24,
+        "fit": "depuis l'alarme",
+        "status": "insufficient",
+        "predicted_h": null,
+        "low_h": null,
+        "high_h": null,
+        "error_h": null
+      },
+      {
+        "hours_before_danger": 24,
+        "fit": "12 derni\u00e8res heures",
+        "status": "insufficient",
+        "predicted_h": null,
+        "low_h": null,
+        "high_h": null,
+        "error_h": null
+      },
+      {
+        "hours_before_danger": 18,
+        "fit": "depuis l'alarme",
+        "status": "estimated",
+        "predicted_h": 93.1821110039509,
+        "low_h": 66.57283847504422,
+        "high_h": 136.88263942465656,
+        "error_h": 75.1821110039509
+      },
+      {
+        "hours_before_danger": 18,
+        "fit": "12 derni\u00e8res heures",
+        "status": "estimated",
+        "predicted_h": 5.211062764189762,
+        "low_h": 4.7190406505303315,
+        "high_h": 5.806380283661866,
+        "error_h": -12.788937235810238
+      },
+      {
+        "hours_before_danger": 12,
+        "fit": "depuis l'alarme",
+        "status": "estimated",
+        "predicted_h": 66.93233313022338,
+        "low_h": 53.719281180047886,
+        "high_h": 84.99301406205282,
+        "error_h": 54.932333130223384
+      },
+      {
+        "hours_before_danger": 12,
+        "fit": "12 derni\u00e8res heures",
+        "status": "insufficient",
+        "predicted_h": null,
+        "low_h": null,
+        "high_h": null,
+        "error_h": null
+      },
+      {
+        "hours_before_danger": 6,
+        "fit": "depuis l'alarme",
+        "status": "estimated",
+        "predicted_h": 52.962565351835764,
+        "low_h": 45.4060729255728,
+        "high_h": 63.39489751188853,
+        "error_h": 46.962565351835764
+      },
+      {
+        "hours_before_danger": 6,
+        "fit": "12 derni\u00e8res heures",
+        "status": "estimated",
+        "predicted_h": 50.6976415812008,
+        "low_h": 32.611432098920204,
+        "high_h": 116.26342206364134,
+        "error_h": 44.6976415812008
+      }
+    ],
+    "median_abs_error_h": 35.85760924267349,
+    "share_without_estimate": 0.3333333333333333
+  }
+}

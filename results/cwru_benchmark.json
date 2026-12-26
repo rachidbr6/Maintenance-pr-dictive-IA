@@ -1,0 +1,4773 @@
+{
+  "dataset": "CWRU Bearing Data Center, c\u00f4t\u00e9 entra\u00eenement \u00e0 12 kHz (enregistrements sains r\u00e9\u00e9chantillonn\u00e9s depuis 48 kHz)",
+  "threshold_db": 10.5,
+  "records": {
+    "N": {
+      "n": 4,
+      "correct": 4,
+      "accuracy": 1.0,
+      "detected": 0
+    },
+    "IR": {
+      "n": 16,
+      "correct": 12,
+      "accuracy": 0.75,
+      "detected": 12
+    },
+    "B": {
+      "n": 16,
+      "correct": 5,
+      "accuracy": 0.3125,
+      "detected": 7
+    },
+    "OR": {
+      "n": 28,
+      "correct": 24,
+      "accuracy": 0.8571428571428571,
+      "detected": 25
+    },
+    "faults": {
+      "n": 60,
+      "correct": 41,
+      "detected": 44
+    }
+  },
+  "windows_1s": {
+    "N": {
+      "n": 35,
+      "correct": 35,
+      "accuracy": 1.0,
+      "detected": 0
+    },
+    "IR": {
+      "n": 160,
+      "correct": 123,
+      "accuracy": 0.76875,
+      "detected": 123
+    },
+    "B": {
+      "n": 160,
+      "correct": 32,
+      "accuracy": 0.2,
+      "detected": 43
+    },
+    "OR": {
+      "n": 280,
+      "correct": 232,
+      "accuracy": 0.8285714285714286,
+      "detected": 235
+    },
+    "faults": {
+      "n": 600,
+      "correct": 387,
+      "detected": 401
+    }
+  },
+  "confusion_records": {
+    "N": {
+      "None": 4,
+      "BPFI": 0,
+      "BSF": 0,
+      "BPFO": 0
+    },
+    "IR": {
+      "None": 4,
+      "BPFI": 12,
+      "BSF": 0,
+      "BPFO": 0
+    },
+    "B": {
+      "None": 9,
+      "BPFI": 1,
+      "BSF": 5,
+      "BPFO": 1
+    },
+    "OR": {
+      "None": 3,
+      "BPFI": 1,
+      "BSF": 0,
+      "BPFO": 24
+    }
+  },
+  "confusion_windows_1s": {
+    "N": {
+      "None": 35,
+      "BPFI": 0,
+      "BSF": 0,
+      "BPFO": 0
+    },
+    "IR": {
+      "None": 37,
+      "BPFI": 123,
+      "BSF": 0,
+      "BPFO": 0
+    },
+    "B": {
+      "None": 117,
+      "BPFI": 11,
+      "BSF": 32,
+      "BPFO": 0
+    },
+    "OR": {
+      "None": 45,
+      "BPFI": 3,
+      "BSF": 0,
+      "BPFO": 232
+    }
+  },
+  "median_ms_full_record": 6310.7916499975545,
+  "rows": [
+    {
+      "file_id": 97,
+      "name": "Normal_0",
+      "fault": "N",
+      "size_in": null,
+      "load_hp": 0,
+      "position": null,
+      "rpm": 1796.0,
+      "expected": null,
+      "predicted": null,
+      "score_db": 7.3554095182242465,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 6.291761570589286,
+          "BPFI": 7.3554095182242465,
+          "BSF": 2.3135280578352484
+        },
+        "cpw": {
+          "BPFO": 3.248316858648427,
+          "BPFI": 2.9028779733371723,
+          "BSF": 2.7007720515404037
+        }
+      },
+      "kurtogram_band_hz": [
+        2250.0,
+        3000.0
+      ],
+      "duration_s": 5.082083333333333,
+      "full_ms": 1872.218200005591,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 4.63626578819249
+        },
+        {
+          "fault": null,
+          "score_db": 6.2614870179070605
+        },
+        {
+          "fault": null,
+          "score_db": 3.657624029831966
+        },
+        {
+          "fault": null,
+          "score_db": 5.123167495919482
+        },
+        {
+          "fault": null,
+          "score_db": 4.0644953520109945
+        }
+      ]
+    },
+    {
+      "file_id": 98,
+      "name": "Normal_1",
+      "fault": "N",
+      "size_in": null,
+      "load_hp": 1,
+      "position": null,
+      "rpm": 1772.0,
+      "expected": null,
+      "predicted": null,
+      "score_db": 5.270702966193168,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 4.132208452705786,
+          "BPFI": 5.270702966193168,
+          "BSF": 1.8450548273808518
+        },
+        "cpw": {
+          "BPFO": 3.061485425804465,
+          "BPFI": 1.878213887161671,
+          "BSF": 1.9971658439162938
+        }
+      },
+      "kurtogram_band_hz": [
+        2000.0,
+        4000.0
+      ],
+      "duration_s": 10.081333333333333,
+      "full_ms": 4868.551500003377,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 5.586145109101619
+        },
+        {
+          "fault": null,
+          "score_db": 5.419525952134327
+        },
+        {
+          "fault": null,
+          "score_db": 4.828600294785421
+        },
+        {
+          "fault": null,
+          "score_db": 3.4808619675379675
+        },
+        {
+          "fault": null,
+          "score_db": 4.751918213757067
+        },
+        {
+          "fault": null,
+          "score_db": 4.147095997791698
+        },
+        {
+          "fault": null,
+          "score_db": 4.257840036095008
+        },
+        {
+          "fault": null,
+          "score_db": 4.618892208693111
+        },
+        {
+          "fault": null,
+          "score_db": 6.148981447607962
+        },
+        {
+          "fault": null,
+          "score_db": 4.117867061737864
+        }
+      ]
+    },
+    {
+      "file_id": 99,
+      "name": "Normal_2",
+      "fault": "N",
+      "size_in": null,
+      "load_hp": 2,
+      "position": null,
+      "rpm": 1750.0,
+      "expected": null,
+      "predicted": null,
+      "score_db": 5.258059168495346,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 4.103156880919494,
+          "BPFI": 5.258059168495346,
+          "BSF": 2.3018133741414757
+        },
+        "cpw": {
+          "BPFO": 3.000951847468971,
+          "BPFI": 1.9001688043316167,
+          "BSF": 3.0501930876474663
+        }
+      },
+      "kurtogram_band_hz": [
+        2000.0,
+        4000.0
+      ],
+      "duration_s": 10.081333333333333,
+      "full_ms": 5011.4066999958595,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 6.030960134146612
+        },
+        {
+          "fault": null,
+          "score_db": 5.3119465041340135
+        },
+        {
+          "fault": null,
+          "score_db": 4.7095237664876315
+        },
+        {
+          "fault": null,
+          "score_db": 3.4014661115843454
+        },
+        {
+          "fault": null,
+          "score_db": 4.91013229452494
+        },
+        {
+          "fault": null,
+          "score_db": 4.407594380457398
+        },
+        {
+          "fault": null,
+          "score_db": 4.151953811527916
+        },
+        {
+          "fault": null,
+          "score_db": 4.687503837297225
+        },
+        {
+          "fault": null,
+          "score_db": 6.0972529156895625
+        },
+        {
+          "fault": null,
+          "score_db": 4.185032481359885
+        }
+      ]
+    },
+    {
+      "file_id": 100,
+      "name": "Normal_3",
+      "fault": "N",
+      "size_in": null,
+      "load_hp": 3,
+      "position": null,
+      "rpm": 1725.0,
+      "expected": null,
+      "predicted": null,
+      "score_db": 7.920502459555906,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 5.243766800180357,
+          "BPFI": 7.920502459555906,
+          "BSF": 1.9574455652085243
+        },
+        "cpw": {
+          "BPFO": 3.484601125229813,
+          "BPFI": 2.091386482386392,
+          "BSF": 2.3910080101142848
+        }
+      },
+      "kurtogram_band_hz": [
+        2500.0,
+        3000.0
+      ],
+      "duration_s": 10.117583333333334,
+      "full_ms": 7862.030500000401,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 5.675628705262156
+        },
+        {
+          "fault": null,
+          "score_db": 7.823644730848697
+        },
+        {
+          "fault": null,
+          "score_db": 4.688042098927543
+        },
+        {
+          "fault": null,
+          "score_db": 5.24208066602262
+        },
+        {
+          "fault": null,
+          "score_db": 7.297055491895386
+        },
+        {
+          "fault": null,
+          "score_db": 4.679874452811455
+        },
+        {
+          "fault": null,
+          "score_db": 6.666279013050408
+        },
+        {
+          "fault": null,
+          "score_db": 5.79044354499955
+        },
+        {
+          "fault": null,
+          "score_db": 4.156091180630745
+        },
+        {
+          "fault": null,
+          "score_db": 4.5818095311351135
+        }
+      ]
+    },
+    {
+      "file_id": 105,
+      "name": "IR007_0",
+      "fault": "IR",
+      "size_in": 0.007,
+      "load_hp": 0,
+      "position": null,
+      "rpm": 1797.0,
+      "expected": "BPFI",
+      "predicted": "BPFI",
+      "score_db": 31.397045619863178,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 16.606106034853383,
+          "BPFI": 31.397045619863178,
+          "BSF": 17.211810742119006
+        },
+        "cpw": {
+          "BPFO": 9.47671406814304,
+          "BPFI": 17.9808720926476,
+          "BSF": 7.252305128849848
+        }
+      },
+      "kurtogram_band_hz": [
+        2000.0,
+        4000.0
+      ],
+      "duration_s": 10.105416666666667,
+      "full_ms": 3436.529699996754,
+      "windows": [
+        {
+          "fault": "BPFI",
+          "score_db": 26.428225707485264
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 14.220703465257003
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 16.734210304979158
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 26.471945119497605
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 26.737283622078202
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 26.546085825473014
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 27.020942994291946
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 27.99951985918313
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 26.350665502663063
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 22.91540794231396
+        }
+      ]
+    },
+    {
+      "file_id": 106,
+      "name": "IR007_1",
+      "fault": "IR",
+      "size_in": 0.007,
+      "load_hp": 1,
+      "position": null,
+      "rpm": 1772.0,
+      "expected": "BPFI",
+      "predicted": "BPFI",
+      "score_db": 32.50898236351216,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 16.540997702679803,
+          "BPFI": 32.50898236351216,
+          "BSF": 17.19188226528432
+        },
+        "cpw": {
+          "BPFO": 9.096887765163231,
+          "BPFI": 16.946438994809263,
+          "BSF": 4.296994757323362
+        }
+      },
+      "kurtogram_band_hz": [
+        2000.0,
+        4000.0
+      ],
+      "duration_s": 10.165916666666666,
+      "full_ms": 5724.050500000885,
+      "windows": [
+        {
+          "fault": "BPFI",
+          "score_db": 27.460425482784128
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 28.245328003507723
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 27.55356642329376
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 28.04662824095079
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 27.731177005020662
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 26.688717856238632
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 27.64473747011806
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 24.333009908077944
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 26.913710173903446
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 21.9558085880648
+        }
+      ]
+    },
+    {
+      "file_id": 107,
+      "name": "IR007_2",
+      "fault": "IR",
+      "size_in": 0.007,
+      "load_hp": 2,
+      "position": null,
+      "rpm": 1748.0,
+      "expected": "BPFI",
+      "predicted": "BPFI",
+      "score_db": 29.27353702050892,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 16.806226470216465,
+          "BPFI": 29.27353702050892,
+          "BSF": 14.897695870041783
+        },
+        "cpw": {
+          "BPFO": 9.183854632508389,
+          "BPFI": 15.990690709132302,
+          "BSF": 5.804250125119387
+        }
+      },
+      "kurtogram_band_hz": [
+        3000.0,
+        4000.0
+      ],
+      "duration_s": 10.178,
+      "full_ms": 5416.760799998883,
+      "windows": [
+        {
+          "fault": "BPFI",
+          "score_db": 23.44459595656386
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 22.571871800735835
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 23.203451608768326
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 25.89805017343963
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 27.63017954643282
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 25.070263694090954
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 24.25644784012474
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 24.718137678158257
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 24.862150538166357
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 24.517986110451357
+        }
+      ]
+    },
+    {
+      "file_id": 108,
+      "name": "IR007_3",
+      "fault": "IR",
+      "size_in": 0.007,
+      "load_hp": 3,
+      "position": null,
+      "rpm": 1721.0,
+      "expected": "BPFI",
+      "predicted": "BPFI",
+      "score_db": 18.518701721110858,
+      "method": "cpw",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 5.5766256978446185,
+          "BPFI": 8.207606335551917,
+          "BSF": 0.5512861889242147
+        },
+        "cpw": {
+          "BPFO": 10.221559885816152,
+          "BPFI": 18.518701721110858,
+          "BSF": 3.5869821433860345
+        }
+      },
+      "kurtogram_band_hz": [
+        5500.0,
+        6000.0
+      ],
+      "duration_s": 10.243083333333333,
+      "full_ms": 7853.593200001342,
+      "windows": [
+        {
+          "fault": "BPFI",
+          "score_db": 25.462894444232035
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 15.549154986469613
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 16.522456291916818
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 16.97330997180401
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 16.50898851343996
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 16.716541292478773
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 18.894859006330215
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 17.88759846211115
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 18.301960676496968
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 18.757348264082683
+        }
+      ]
+    },
+    {
+      "file_id": 118,
+      "name": "B007_0",
+      "fault": "B",
+      "size_in": 0.007,
+      "load_hp": 0,
+      "position": null,
+      "rpm": 1796.0,
+      "expected": "BSF",
+      "predicted": null,
+      "score_db": 10.275504297040984,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 10.275504297040984,
+          "BPFI": 9.303907266198173,
+          "BSF": 6.759357911945472
+        },
+        "cpw": {
+          "BPFO": 2.8900040455969593,
+          "BPFI": 1.8700225438363938,
+          "BSF": 1.9182534061281054
+        }
+      },
+      "kurtogram_band_hz": [
+        1500.0,
+        2250.0
+      ],
+      "duration_s": 10.21425,
+      "full_ms": 5555.137899995316,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 9.123702491503673
+        },
+        {
+          "fault": null,
+          "score_db": 8.301751442994739
+        },
+        {
+          "fault": null,
+          "score_db": 9.0328335980834
+        },
+        {
+          "fault": null,
+          "score_db": 7.887270544064739
+        },
+        {
+          "fault": null,
+          "score_db": 7.642129169905241
+        },
+        {
+          "fault": null,
+          "score_db": 9.010484775896863
+        },
+        {
+          "fault": null,
+          "score_db": 9.302017253683522
+        },
+        {
+          "fault": null,
+          "score_db": 7.200907940669625
+        },
+        {
+          "fault": null,
+          "score_db": 7.967312443257553
+        },
+        {
+          "fault": null,
+          "score_db": 8.562246729988468
+        }
+      ]
+    },
+    {
+      "file_id": 119,
+      "name": "B007_1",
+      "fault": "B",
+      "size_in": 0.007,
+      "load_hp": 1,
+      "position": null,
+      "rpm": 1772.0,
+      "expected": "BSF",
+      "predicted": null,
+      "score_db": 6.344414930109048,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 4.2978806789984745,
+          "BPFI": 4.731477337183465,
+          "BSF": 6.344414930109048
+        },
+        "cpw": {
+          "BPFO": 2.2055129040589794,
+          "BPFI": 1.4112284341804997,
+          "BSF": 2.243352008401908
+        }
+      },
+      "kurtogram_band_hz": [
+        4500.0,
+        6000.0
+      ],
+      "duration_s": 10.1175,
+      "full_ms": 2068.5358999980963,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 4.568966241072099
+        },
+        {
+          "fault": null,
+          "score_db": 4.130881672866091
+        },
+        {
+          "fault": null,
+          "score_db": 7.30881987145847
+        },
+        {
+          "fault": null,
+          "score_db": 5.0734026052093615
+        },
+        {
+          "fault": null,
+          "score_db": 5.26556467864848
+        },
+        {
+          "fault": null,
+          "score_db": 4.139810154591636
+        },
+        {
+          "fault": null,
+          "score_db": 4.93054293847929
+        },
+        {
+          "fault": null,
+          "score_db": 4.886183976816628
+        },
+        {
+          "fault": null,
+          "score_db": 5.966286155285925
+        },
+        {
+          "fault": null,
+          "score_db": 7.453695922381414
+        }
+      ]
+    },
+    {
+      "file_id": 120,
+      "name": "B007_2",
+      "fault": "B",
+      "size_in": 0.007,
+      "load_hp": 2,
+      "position": null,
+      "rpm": 1748.0,
+      "expected": "BSF",
+      "predicted": "BPFO",
+      "score_db": 11.106426056496943,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 11.106426056496943,
+          "BPFI": 9.216470902845023,
+          "BSF": 5.693727421211642
+        },
+        "cpw": {
+          "BPFO": 1.4151120979572807,
+          "BPFI": 2.494161940012871,
+          "BSF": 1.9372777610247107
+        }
+      },
+      "kurtogram_band_hz": [
+        2250.0,
+        3000.0
+      ],
+      "duration_s": 10.129666666666667,
+      "full_ms": 6388.096800001222,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 6.289075695328185
+        },
+        {
+          "fault": null,
+          "score_db": 6.6504933544516955
+        },
+        {
+          "fault": null,
+          "score_db": 5.778617412393643
+        },
+        {
+          "fault": null,
+          "score_db": 6.30549332119522
+        },
+        {
+          "fault": null,
+          "score_db": 6.727850746854905
+        },
+        {
+          "fault": null,
+          "score_db": 7.664420030391343
+        },
+        {
+          "fault": null,
+          "score_db": 3.940528460021947
+        },
+        {
+          "fault": null,
+          "score_db": 9.146395819476652
+        },
+        {
+          "fault": null,
+          "score_db": 7.948146411165312
+        },
+        {
+          "fault": null,
+          "score_db": 7.2611160395350955
+        }
+      ]
+    },
+    {
+      "file_id": 121,
+      "name": "B007_3",
+      "fault": "B",
+      "size_in": 0.007,
+      "load_hp": 3,
+      "position": null,
+      "rpm": 1722.0,
+      "expected": "BSF",
+      "predicted": null,
+      "score_db": 4.377496850050898,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 4.377496850050898,
+          "BPFI": 3.9529387836483822,
+          "BSF": 1.6706778135860016
+        },
+        "cpw": {
+          "BPFO": 4.321267477163229,
+          "BPFI": 3.79382535720939,
+          "BSF": 1.5713596202940634
+        }
+      },
+      "kurtogram_band_hz": [
+        5500.0,
+        6000.0
+      ],
+      "duration_s": 10.129666666666667,
+      "full_ms": 8767.559200001415,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 6.308221016817441
+        },
+        {
+          "fault": null,
+          "score_db": 5.099926781334151
+        },
+        {
+          "fault": null,
+          "score_db": 6.000531509739456
+        },
+        {
+          "fault": null,
+          "score_db": 3.868420718776629
+        },
+        {
+          "fault": null,
+          "score_db": 6.8419656306354675
+        },
+        {
+          "fault": null,
+          "score_db": 5.628925376506455
+        },
+        {
+          "fault": null,
+          "score_db": 4.833408570810275
+        },
+        {
+          "fault": null,
+          "score_db": 5.31595521840619
+        },
+        {
+          "fault": null,
+          "score_db": 5.526488885090936
+        },
+        {
+          "fault": null,
+          "score_db": 4.060295250439587
+        }
+      ]
+    },
+    {
+      "file_id": 130,
+      "name": "OR007@6_0",
+      "fault": "OR",
+      "size_in": 0.007,
+      "load_hp": 0,
+      "position": "@6",
+      "rpm": 1796.0,
+      "expected": "BPFO",
+      "predicted": "BPFO",
+      "score_db": 22.810680143796993,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 22.810680143796993,
+          "BPFI": 15.118545287725325,
+          "BSF": 14.849831547698647
+        },
+        "cpw": {
+          "BPFO": 20.3843548107005,
+          "BPFI": 10.89059900883425,
+          "BSF": 9.769355516338516
+        }
+      },
+      "kurtogram_band_hz": [
+        4500.0,
+        6000.0
+      ],
+      "duration_s": 10.165916666666666,
+      "full_ms": 6580.614599995897,
+      "windows": [
+        {
+          "fault": "BPFO",
+          "score_db": 21.70731455310558
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 21.41012476762886
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 19.95122911774151
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 19.25263775763068
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 18.672024636513125
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 19.014761375246454
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 18.50837496411195
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 17.909460924288013
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 19.74091487714859
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 19.13801325107862
+        }
+      ]
+    },
+    {
+      "file_id": 131,
+      "name": "OR007@6_1",
+      "fault": "OR",
+      "size_in": 0.007,
+      "load_hp": 1,
+      "position": "@6",
+      "rpm": 1773.0,
+      "expected": "BPFO",
+      "predicted": "BPFO",
+      "score_db": 24.664897505689595,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 24.664897505689595,
+          "BPFI": 19.343689636094272,
+          "BSF": 18.76529139767844
+        },
+        "cpw": {
+          "BPFO": 21.747427477001537,
+          "BPFI": 12.49489466013552,
+          "BSF": 12.9407411166981
+        }
+      },
+      "kurtogram_band_hz": [
+        4500.0,
+        6000.0
+      ],
+      "duration_s": 10.202166666666667,
+      "full_ms": 6824.667300003057,
+      "windows": [
+        {
+          "fault": "BPFO",
+          "score_db": 21.509721323813896
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 22.44478580810825
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 21.17376263310448
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 20.940471681329683
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 20.487933295531004
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 21.72282197258673
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 20.334498929197814
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 20.738182643765718
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 19.79532528067992
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 20.447353524184855
+        }
+      ]
+    },
+    {
+      "file_id": 132,
+      "name": "OR007@6_2",
+      "fault": "OR",
+      "size_in": 0.007,
+      "load_hp": 2,
+      "position": "@6",
+      "rpm": 1750.0,
+      "expected": "BPFO",
+      "predicted": "BPFO",
+      "score_db": 24.577320949148575,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 24.577320949148575,
+          "BPFI": 18.859342510191052,
+          "BSF": 19.820044694469313
+        },
+        "cpw": {
+          "BPFO": 21.097850445004443,
+          "BPFI": 10.480242851320435,
+          "BSF": 10.404763160131175
+        }
+      },
+      "kurtogram_band_hz": [
+        4500.0,
+        6000.0
+      ],
+      "duration_s": 10.1175,
+      "full_ms": 2338.007300000754,
+      "windows": [
+        {
+          "fault": "BPFO",
+          "score_db": 21.50420737527589
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 20.815286913452542
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 21.067237751597997
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 20.76910479087936
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 20.718258607204177
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 21.07753343180476
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 20.7287145664058
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 19.89733440411799
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 20.06680319391652
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 20.28977104089737
+        }
+      ]
+    },
+    {
+      "file_id": 133,
+      "name": "OR007@6_3",
+      "fault": "OR",
+      "size_in": 0.007,
+      "load_hp": 3,
+      "position": "@6",
+      "rpm": 1725.0,
+      "expected": "BPFO",
+      "predicted": "BPFO",
+      "score_db": 23.709394502658657,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 23.709394502658657,
+          "BPFI": 16.90711311729596,
+          "BSF": 19.869208006201838
+        },
+        "cpw": {
+          "BPFO": 21.053717808053253,
+          "BPFI": 10.763526383766214,
+          "BSF": 10.919555010868763
+        }
+      },
+      "kurtogram_band_hz": [
+        4500.0,
+        6000.0
+      ],
+      "duration_s": 10.21425,
+      "full_ms": 8501.288500003284,
+      "windows": [
+        {
+          "fault": "BPFO",
+          "score_db": 20.776455067734872
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 18.541830001951936
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 19.789548106254827
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 19.466515859885178
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 19.716167450535824
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 21.774916253217174
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 19.82714801327576
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 19.61388629052461
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 20.311415453736295
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 19.32295686682084
+        }
+      ]
+    },
+    {
+      "file_id": 144,
+      "name": "OR007@3_0",
+      "fault": "OR",
+      "size_in": 0.007,
+      "load_hp": 0,
+      "position": "@3",
+      "rpm": 1797.0,
+      "expected": "BPFO",
+      "predicted": "BPFO",
+      "score_db": 21.549890592335593,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 21.549890592335593,
+          "BPFI": 12.663841174013278,
+          "BSF": 16.970231311834873
+        },
+        "cpw": {
+          "BPFO": 17.089781099875143,
+          "BPFI": 7.5583849907966085,
+          "BSF": 5.171819687420913
+        }
+      },
+      "kurtogram_band_hz": [
+        4500.0,
+        6000.0
+      ],
+      "duration_s": 10.190083333333334,
+      "full_ms": 6139.523300000292,
+      "windows": [
+        {
+          "fault": "BPFO",
+          "score_db": 12.196900120521352
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.143806772268459
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.951503893099591
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.597863780001308
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.769496693988831
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.239131708772934
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.958951672481966
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.945028357850877
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.16594636982763
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.042349596890249
+        }
+      ]
+    },
+    {
+      "file_id": 145,
+      "name": "OR007@3_1",
+      "fault": "OR",
+      "size_in": 0.007,
+      "load_hp": 1,
+      "position": "@3",
+      "rpm": 1774.0,
+      "expected": "BPFO",
+      "predicted": "BPFO",
+      "score_db": 23.043722875960867,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 23.043722875960867,
+          "BPFI": 13.362424117108676,
+          "BSF": 16.40482847277749
+        },
+        "cpw": {
+          "BPFO": 15.86133203428438,
+          "BPFI": 5.7878763793015695,
+          "BSF": 2.941127370905984
+        }
+      },
+      "kurtogram_band_hz": [
+        4500.0,
+        6000.0
+      ],
+      "duration_s": 10.153833333333333,
+      "full_ms": 6112.618099999963,
+      "windows": [
+        {
+          "fault": "BPFO",
+          "score_db": 13.731772881189169
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.372899648317095
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.023632622551625
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.288532109966695
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.052569671264532
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.762516798519558
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.797616458458672
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.57652318299276
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.804659389451471
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.844007181399203
+        }
+      ]
+    },
+    {
+      "file_id": 146,
+      "name": "OR007@3_2",
+      "fault": "OR",
+      "size_in": 0.007,
+      "load_hp": 2,
+      "position": "@3",
+      "rpm": 1751.0,
+      "expected": "BPFO",
+      "predicted": "BPFO",
+      "score_db": 24.550713070388618,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 24.550713070388618,
+          "BPFI": 15.355412559377523,
+          "BSF": 12.722946371193467
+        },
+        "cpw": {
+          "BPFO": 16.433439618797156,
+          "BPFI": 5.5406443224525015,
+          "BSF": 3.3130657550412894
+        }
+      },
+      "kurtogram_band_hz": [
+        4500.0,
+        6000.0
+      ],
+      "duration_s": 10.129666666666667,
+      "full_ms": 6287.073999999848,
+      "windows": [
+        {
+          "fault": "BPFO",
+          "score_db": 15.595428742990471
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.851920838194452
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.272069577498758
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 16.51205773693781
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.726316750866022
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.170814207109144
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.108372296772767
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.066764739721586
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.703396295325462
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.675938961339352
+        }
+      ]
+    },
+    {
+      "file_id": 147,
+      "name": "OR007@3_3",
+      "fault": "OR",
+      "size_in": 0.007,
+      "load_hp": 3,
+      "position": "@3",
+      "rpm": 1725.0,
+      "expected": "BPFO",
+      "predicted": "BPFO",
+      "score_db": 23.863541441570366,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 23.863541441570366,
+          "BPFI": 15.355834323942585,
+          "BSF": 13.164954596005192
+        },
+        "cpw": {
+          "BPFO": 16.619407005760774,
+          "BPFI": 6.257475101223658,
+          "BSF": 3.4388184020607895
+        }
+      },
+      "kurtogram_band_hz": [
+        4500.0,
+        6000.0
+      ],
+      "duration_s": 10.190083333333334,
+      "full_ms": 8644.453000000794,
+      "windows": [
+        {
+          "fault": "BPFO",
+          "score_db": 13.830196051067219
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.603462936187729
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.992495644890916
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.272837641292602
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.180381457882667
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.486291305855895
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 16.079184243507225
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.519195847664236
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.800111169986533
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.07501092853736
+        }
+      ]
+    },
+    {
+      "file_id": 156,
+      "name": "OR007@12_0",
+      "fault": "OR",
+      "size_in": 0.007,
+      "load_hp": 0,
+      "position": "@12",
+      "rpm": 1797.0,
+      "expected": "BPFO",
+      "predicted": "BPFO",
+      "score_db": 16.08619640135167,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 16.08619640135167,
+          "BPFI": 13.036501624388077,
+          "BSF": 9.476268789134505
+        },
+        "cpw": {
+          "BPFO": 16.00141541598099,
+          "BPFI": 10.879817888742245,
+          "BSF": 7.461323743826059
+        }
+      },
+      "kurtogram_band_hz": [
+        2250.0,
+        3000.0
+      ],
+      "duration_s": 10.190083333333334,
+      "full_ms": 6369.0013000014005,
+      "windows": [
+        {
+          "fault": "BPFO",
+          "score_db": 12.882277304718787
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.216208226446922
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.721685349141286
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.38857934274092
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.849906095614108
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.145789839870478
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.982072467585759
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.411098990190478
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.175137527562828
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.39302419309455
+        }
+      ]
+    },
+    {
+      "file_id": 158,
+      "name": "OR007@12_1",
+      "fault": "OR",
+      "size_in": 0.007,
+      "load_hp": 1,
+      "position": "@12",
+      "rpm": 1773.0,
+      "expected": "BPFO",
+      "predicted": "BPFO",
+      "score_db": 16.15979104697201,
+      "method": "cpw",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 12.498203899139476,
+          "BPFI": 8.994405143296882,
+          "BSF": 9.050577880112908
+        },
+        "cpw": {
+          "BPFO": 16.15979104697201,
+          "BPFI": 12.781573577726459,
+          "BSF": 10.693706276380947
+        }
+      },
+      "kurtogram_band_hz": [
+        2250.0,
+        3000.0
+      ],
+      "duration_s": 10.165916666666666,
+      "full_ms": 6201.902900000277,
+      "windows": [
+        {
+          "fault": "BPFO",
+          "score_db": 14.50010467813916
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.954016590642857
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.84949229550826
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.23940741869892
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.626168697889105
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.85237150494985
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.276630509895973
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.289158471447356
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.169611553250608
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.963403176304926
+        }
+      ]
+    },
+    {
+      "file_id": 159,
+      "name": "OR007@12_2",
+      "fault": "OR",
+      "size_in": 0.007,
+      "load_hp": 2,
+      "position": "@12",
+      "rpm": 1750.0,
+      "expected": "BPFO",
+      "predicted": "BPFO",
+      "score_db": 20.6557162646118,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 20.6557162646118,
+          "BPFI": 15.236949307766654,
+          "BSF": 14.07734864061456
+        },
+        "cpw": {
+          "BPFO": 17.526099837150937,
+          "BPFI": 11.193231836485772,
+          "BSF": 10.148093047661266
+        }
+      },
+      "kurtogram_band_hz": [
+        4500.0,
+        6000.0
+      ],
+      "duration_s": 10.190083333333334,
+      "full_ms": 6212.563599998248,
+      "windows": [
+        {
+          "fault": "BPFO",
+          "score_db": 15.167681832856768
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.835204147288646
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.76937821932206
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.684330483194596
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.694741487395666
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.177137088671124
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.576821354986109
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.830137864593711
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.704599935677727
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.018277230348787
+        }
+      ]
+    },
+    {
+      "file_id": 160,
+      "name": "OR007@12_3",
+      "fault": "OR",
+      "size_in": 0.007,
+      "load_hp": 3,
+      "position": "@12",
+      "rpm": 1724.0,
+      "expected": "BPFO",
+      "predicted": "BPFO",
+      "score_db": 17.63943283043462,
+      "method": "cpw",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 12.063200502177954,
+          "BPFI": 6.810287329296375,
+          "BSF": 1.9359914425075115
+        },
+        "cpw": {
+          "BPFO": 17.63943283043462,
+          "BPFI": 11.184144179840754,
+          "BSF": 9.128505679001657
+        }
+      },
+      "kurtogram_band_hz": [
+        5500.0,
+        6000.0
+      ],
+      "duration_s": 10.178,
+      "full_ms": 9068.860399995174,
+      "windows": [
+        {
+          "fault": "BPFO",
+          "score_db": 12.7496501627549
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.869824437582253
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 11.095661691811918
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.16449609133959
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.749285465219458
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.29574672945726
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.55278275862141
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.762929703222598
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.31059102068238
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.078371873185759
+        }
+      ]
+    },
+    {
+      "file_id": 169,
+      "name": "IR014_0",
+      "fault": "IR",
+      "size_in": 0.014,
+      "load_hp": 0,
+      "position": null,
+      "rpm": 1796.0,
+      "expected": "BPFI",
+      "predicted": "BPFI",
+      "score_db": 24.589631583701337,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 15.899547731820794,
+          "BPFI": 24.589631583701337,
+          "BSF": 20.632210927244483
+        },
+        "cpw": {
+          "BPFO": 10.181518160357735,
+          "BPFI": 17.28578534989092,
+          "BSF": 10.282937259374481
+        }
+      },
+      "kurtogram_band_hz": [
+        2250.0,
+        3000.0
+      ],
+      "duration_s": 10.153833333333333,
+      "full_ms": 5737.984899998992,
+      "windows": [
+        {
+          "fault": "BPFI",
+          "score_db": 15.96051744322418
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 13.695158193822364
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 14.43610416550285
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 15.220071037767685
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 15.23233511786564
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 14.846685780450652
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 14.062196164009968
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 16.46107350748483
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 14.004964402423967
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 14.890605550906916
+        }
+      ]
+    },
+    {
+      "file_id": 170,
+      "name": "IR014_1",
+      "fault": "IR",
+      "size_in": 0.014,
+      "load_hp": 1,
+      "position": null,
+      "rpm": 1774.0,
+      "expected": "BPFI",
+      "predicted": "BPFI",
+      "score_db": 19.179577973135032,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 11.775857278006233,
+          "BPFI": 19.179577973135032,
+          "BSF": 11.819668684308578
+        },
+        "cpw": {
+          "BPFO": 8.15399796145099,
+          "BPFI": 14.19828147987657,
+          "BSF": 8.743930301573272
+        }
+      },
+      "kurtogram_band_hz": [
+        2000.0,
+        4000.0
+      ],
+      "duration_s": 10.153833333333333,
+      "full_ms": 5863.160300003074,
+      "windows": [
+        {
+          "fault": "BPFI",
+          "score_db": 10.982383122013136
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 11.536061215242329
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 13.388332355174356
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 14.072384530190856
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 12.18891089044602
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 11.741714937265588
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 12.962412187469265
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 12.821183189255981
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 12.713309567131368
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 12.675245899116879
+        }
+      ]
+    },
+    {
+      "file_id": 171,
+      "name": "IR014_2",
+      "fault": "IR",
+      "size_in": 0.014,
+      "load_hp": 2,
+      "position": null,
+      "rpm": 1752.0,
+      "expected": "BPFI",
+      "predicted": "BPFI",
+      "score_db": 18.231981124032384,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 10.657330913333267,
+          "BPFI": 18.231981124032384,
+          "BSF": 10.561741860696028
+        },
+        "cpw": {
+          "BPFO": 7.937184404998367,
+          "BPFI": 15.214252889169387,
+          "BSF": 9.019327514969287
+        }
+      },
+      "kurtogram_band_hz": [
+        2000.0,
+        4000.0
+      ],
+      "duration_s": 10.153833333333333,
+      "full_ms": 6223.358200004441,
+      "windows": [
+        {
+          "fault": "BPFI",
+          "score_db": 13.412886851390056
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 12.562551737433303
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 13.79344713594418
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 13.65049238045259
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 13.028887136227333
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 12.806000958360721
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 13.681030051684292
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 12.856706141501995
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 13.621949483712875
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 13.137591210283986
+        }
+      ]
+    },
+    {
+      "file_id": 172,
+      "name": "IR014_3",
+      "fault": "IR",
+      "size_in": 0.014,
+      "load_hp": 3,
+      "position": null,
+      "rpm": 1728.0,
+      "expected": "BPFI",
+      "predicted": "BPFI",
+      "score_db": 18.199265021732277,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 10.681353274592336,
+          "BPFI": 18.199265021732277,
+          "BSF": 11.343311337210269
+        },
+        "cpw": {
+          "BPFO": 8.700185646233948,
+          "BPFI": 14.10807653049844,
+          "BSF": 8.527650506672368
+        }
+      },
+      "kurtogram_band_hz": [
+        2000.0,
+        4000.0
+      ],
+      "duration_s": 10.14175,
+      "full_ms": 8490.959799994016,
+      "windows": [
+        {
+          "fault": "BPFI",
+          "score_db": 12.333181051073437
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 12.75671585899542
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 13.08946581491757
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 11.603738399300795
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 12.908777882750446
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 11.96449614253151
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 11.863423387308012
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 11.95762084035822
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 11.767092812325945
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 11.32426679247157
+        }
+      ]
+    },
+    {
+      "file_id": 185,
+      "name": "B014_0",
+      "fault": "B",
+      "size_in": 0.014,
+      "load_hp": 0,
+      "position": null,
+      "rpm": 1796.0,
+      "expected": "BSF",
+      "predicted": null,
+      "score_db": 5.30484831625272,
+      "method": "cpw",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 2.786116670519846,
+          "BPFI": 4.423451164375477,
+          "BSF": 5.263937712228113
+        },
+        "cpw": {
+          "BPFO": 0.9566122090615173,
+          "BPFI": 2.2526499493883545,
+          "BSF": 5.30484831625272
+        }
+      },
+      "kurtogram_band_hz": [
+        5000.0,
+        6000.0
+      ],
+      "duration_s": 10.153833333333333,
+      "full_ms": 6396.07700000488,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 4.950892721652363
+        },
+        {
+          "fault": null,
+          "score_db": 4.62952876712555
+        },
+        {
+          "fault": null,
+          "score_db": 8.061378128232354
+        },
+        {
+          "fault": null,
+          "score_db": 5.438938663470976
+        },
+        {
+          "fault": null,
+          "score_db": 2.503501764952448
+        },
+        {
+          "fault": null,
+          "score_db": 2.787919464202484
+        },
+        {
+          "fault": null,
+          "score_db": 5.682114431078057
+        },
+        {
+          "fault": null,
+          "score_db": 5.51096370943703
+        },
+        {
+          "fault": null,
+          "score_db": 5.022257052857809
+        },
+        {
+          "fault": null,
+          "score_db": 3.7918409251532443
+        }
+      ]
+    },
+    {
+      "file_id": 186,
+      "name": "B014_1",
+      "fault": "B",
+      "size_in": 0.014,
+      "load_hp": 1,
+      "position": null,
+      "rpm": 1772.0,
+      "expected": "BSF",
+      "predicted": null,
+      "score_db": 3.7807737106209194,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 1.8707897762070957,
+          "BPFI": 1.6259239284683797,
+          "BSF": 3.7807737106209194
+        },
+        "cpw": {
+          "BPFO": 1.6031589251036125,
+          "BPFI": 1.3222765168358577,
+          "BSF": 3.4851643075693026
+        }
+      },
+      "kurtogram_band_hz": [
+        2000.0,
+        4000.0
+      ],
+      "duration_s": 10.178,
+      "full_ms": 6853.577400004724,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 5.210700613162562
+        },
+        {
+          "fault": null,
+          "score_db": 3.976594652854633
+        },
+        {
+          "fault": null,
+          "score_db": 4.4526093487100775
+        },
+        {
+          "fault": null,
+          "score_db": 5.019429579302848
+        },
+        {
+          "fault": null,
+          "score_db": 3.424232916543991
+        },
+        {
+          "fault": null,
+          "score_db": 4.502941682212831
+        },
+        {
+          "fault": null,
+          "score_db": 6.768964285532977
+        },
+        {
+          "fault": null,
+          "score_db": 4.2891044319744305
+        },
+        {
+          "fault": null,
+          "score_db": 5.425377166417034
+        },
+        {
+          "fault": null,
+          "score_db": 5.973909302526195
+        }
+      ]
+    },
+    {
+      "file_id": 187,
+      "name": "B014_2",
+      "fault": "B",
+      "size_in": 0.014,
+      "load_hp": 2,
+      "position": null,
+      "rpm": 1749.0,
+      "expected": "BSF",
+      "predicted": null,
+      "score_db": 2.995580952977068,
+      "method": "cpw",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 1.3048795414665806,
+          "BPFI": 1.6697893786364855,
+          "BSF": 2.5204674937046523
+        },
+        "cpw": {
+          "BPFO": 1.0647272090615436,
+          "BPFI": 1.9082155516394348,
+          "BSF": 2.995580952977068
+        }
+      },
+      "kurtogram_band_hz": [
+        2250.0,
+        3000.0
+      ],
+      "duration_s": 10.165916666666666,
+      "full_ms": 6475.003299994569,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 6.320325397276951
+        },
+        {
+          "fault": null,
+          "score_db": 6.782615171700883
+        },
+        {
+          "fault": null,
+          "score_db": 3.2387699250285715
+        },
+        {
+          "fault": null,
+          "score_db": 4.486942557498407
+        },
+        {
+          "fault": null,
+          "score_db": 6.5300653578987955
+        },
+        {
+          "fault": null,
+          "score_db": 2.8249171887647417
+        },
+        {
+          "fault": null,
+          "score_db": 5.396035396771847
+        },
+        {
+          "fault": null,
+          "score_db": 3.031524753001855
+        },
+        {
+          "fault": null,
+          "score_db": 5.7348167858758305
+        },
+        {
+          "fault": null,
+          "score_db": 4.1917174825542585
+        }
+      ]
+    },
+    {
+      "file_id": 188,
+      "name": "B014_3",
+      "fault": "B",
+      "size_in": 0.014,
+      "load_hp": 3,
+      "position": null,
+      "rpm": 1724.0,
+      "expected": "BSF",
+      "predicted": null,
+      "score_db": 2.976566778279893,
+      "method": "cpw",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 1.1590382602873441,
+          "BPFI": 1.7963948697376253,
+          "BSF": 2.5355762430072257
+        },
+        "cpw": {
+          "BPFO": 1.0859566566749823,
+          "BPFI": 1.3225502453441478,
+          "BSF": 2.976566778279893
+        }
+      },
+      "kurtogram_band_hz": [
+        3000.0,
+        6000.0
+      ],
+      "duration_s": 10.178,
+      "full_ms": 9090.018700000655,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 3.4981038571101566
+        },
+        {
+          "fault": null,
+          "score_db": 3.1266664609302506
+        },
+        {
+          "fault": null,
+          "score_db": 2.6823196370521423
+        },
+        {
+          "fault": null,
+          "score_db": 5.398564552242648
+        },
+        {
+          "fault": null,
+          "score_db": 4.834863759188268
+        },
+        {
+          "fault": null,
+          "score_db": 5.817127780942505
+        },
+        {
+          "fault": null,
+          "score_db": 5.255338836165196
+        },
+        {
+          "fault": null,
+          "score_db": 4.42345018520243
+        },
+        {
+          "fault": null,
+          "score_db": 5.82654061541299
+        },
+        {
+          "fault": null,
+          "score_db": 6.146138815988018
+        }
+      ]
+    },
+    {
+      "file_id": 197,
+      "name": "OR014@6_0",
+      "fault": "OR",
+      "size_in": 0.014,
+      "load_hp": 0,
+      "position": "@6",
+      "rpm": 1796.0,
+      "expected": "BPFO",
+      "predicted": "BPFI",
+      "score_db": 11.313312050918249,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 7.743666204524165,
+          "BPFI": 11.313312050918249,
+          "BSF": 4.4436138984854425
+        },
+        "cpw": {
+          "BPFO": 1.237801413028984,
+          "BPFI": 0.7637811522027826,
+          "BSF": 2.0229345695122665
+        }
+      },
+      "kurtogram_band_hz": [
+        1500.0,
+        2250.0
+      ],
+      "duration_s": 10.153833333333333,
+      "full_ms": 6069.489400004386,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 6.679713384151171
+        },
+        {
+          "fault": null,
+          "score_db": 8.8986129450942
+        },
+        {
+          "fault": null,
+          "score_db": 8.626960351052823
+        },
+        {
+          "fault": null,
+          "score_db": 7.45990810888843
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 11.7416919779171
+        },
+        {
+          "fault": null,
+          "score_db": 6.396372349640959
+        },
+        {
+          "fault": null,
+          "score_db": 8.132577357401116
+        },
+        {
+          "fault": null,
+          "score_db": 8.940100041472093
+        },
+        {
+          "fault": null,
+          "score_db": 5.5957112455353855
+        },
+        {
+          "fault": null,
+          "score_db": 6.344951871483461
+        }
+      ]
+    },
+    {
+      "file_id": 198,
+      "name": "OR014@6_1",
+      "fault": "OR",
+      "size_in": 0.014,
+      "load_hp": 1,
+      "position": "@6",
+      "rpm": 1772.0,
+      "expected": "BPFO",
+      "predicted": null,
+      "score_db": 8.88394663800526,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 2.5062050386044823,
+          "BPFI": 8.88394663800526,
+          "BSF": 5.68269369266644
+        },
+        "cpw": {
+          "BPFO": 1.6851463070787331,
+          "BPFI": 2.3583827572881875,
+          "BSF": 1.0002474581943397
+        }
+      },
+      "kurtogram_band_hz": [
+        4500.0,
+        6000.0
+      ],
+      "duration_s": 10.178,
+      "full_ms": 5839.936999997008,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 7.521739937842211
+        },
+        {
+          "fault": null,
+          "score_db": 3.918526365582861
+        },
+        {
+          "fault": null,
+          "score_db": 5.219902157294991
+        },
+        {
+          "fault": null,
+          "score_db": 4.8611013198461785
+        },
+        {
+          "fault": null,
+          "score_db": 6.3087746810706715
+        },
+        {
+          "fault": null,
+          "score_db": 5.953805044086235
+        },
+        {
+          "fault": null,
+          "score_db": 5.75915141368704
+        },
+        {
+          "fault": null,
+          "score_db": 6.571343581861823
+        },
+        {
+          "fault": null,
+          "score_db": 5.456196666223462
+        },
+        {
+          "fault": null,
+          "score_db": 6.2222542377708185
+        }
+      ]
+    },
+    {
+      "file_id": 199,
+      "name": "OR014@6_2",
+      "fault": "OR",
+      "size_in": 0.014,
+      "load_hp": 2,
+      "position": "@6",
+      "rpm": 1749.0,
+      "expected": "BPFO",
+      "predicted": null,
+      "score_db": 9.654864858394683,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 5.236372015572449,
+          "BPFI": 9.654864858394683,
+          "BSF": 6.063939867630973
+        },
+        "cpw": {
+          "BPFO": 2.033491919352792,
+          "BPFI": 1.3960896242693162,
+          "BSF": 1.9879834092910045
+        }
+      },
+      "kurtogram_band_hz": [
+        4500.0,
+        5250.0
+      ],
+      "duration_s": 10.153833333333333,
+      "full_ms": 5457.169599998451,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 5.436173353135001
+        },
+        {
+          "fault": null,
+          "score_db": 7.393581894259123
+        },
+        {
+          "fault": null,
+          "score_db": 6.1321560322975355
+        },
+        {
+          "fault": null,
+          "score_db": 6.754612506064451
+        },
+        {
+          "fault": null,
+          "score_db": 6.4849336743692305
+        },
+        {
+          "fault": null,
+          "score_db": 7.929963936041625
+        },
+        {
+          "fault": null,
+          "score_db": 6.733887417856347
+        },
+        {
+          "fault": null,
+          "score_db": 7.5683543623441905
+        },
+        {
+          "fault": null,
+          "score_db": 6.638766308568047
+        },
+        {
+          "fault": null,
+          "score_db": 8.093532096305179
+        }
+      ]
+    },
+    {
+      "file_id": 200,
+      "name": "OR014@6_3",
+      "fault": "OR",
+      "size_in": 0.014,
+      "load_hp": 3,
+      "position": "@6",
+      "rpm": 1723.0,
+      "expected": "BPFO",
+      "predicted": null,
+      "score_db": 4.322587924830601,
+      "method": "cpw",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 1.0708879792471704,
+          "BPFI": 3.228673105930994,
+          "BSF": 1.2494073478422192
+        },
+        "cpw": {
+          "BPFO": 3.0212865743452606,
+          "BPFI": 4.322587924830601,
+          "BSF": 2.823854352640998
+        }
+      },
+      "kurtogram_band_hz": [
+        5500.0,
+        6000.0
+      ],
+      "duration_s": 10.165916666666666,
+      "full_ms": 8462.217800006329,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 4.7060960378493535
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 11.113912360733869
+        },
+        {
+          "fault": null,
+          "score_db": 6.818753360480623
+        },
+        {
+          "fault": null,
+          "score_db": 7.24302457803555
+        },
+        {
+          "fault": null,
+          "score_db": 8.675830209490321
+        },
+        {
+          "fault": null,
+          "score_db": 7.519243409255491
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 11.876606458481909
+        },
+        {
+          "fault": null,
+          "score_db": 7.126314556009881
+        },
+        {
+          "fault": null,
+          "score_db": 8.048574895822986
+        },
+        {
+          "fault": null,
+          "score_db": 4.952933613137735
+        }
+      ]
+    },
+    {
+      "file_id": 209,
+      "name": "IR021_0",
+      "fault": "IR",
+      "size_in": 0.021,
+      "load_hp": 0,
+      "position": null,
+      "rpm": 1797.0,
+      "expected": "BPFI",
+      "predicted": "BPFI",
+      "score_db": 21.53971967837687,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 13.697544613790011,
+          "BPFI": 21.53971967837687,
+          "BSF": 13.491035544870117
+        },
+        "cpw": {
+          "BPFO": 10.188979348169811,
+          "BPFI": 19.849912056829574,
+          "BSF": 5.618327267942171
+        }
+      },
+      "kurtogram_band_hz": [
+        4500.0,
+        6000.0
+      ],
+      "duration_s": 10.178,
+      "full_ms": 6736.174999998184,
+      "windows": [
+        {
+          "fault": "BPFI",
+          "score_db": 17.422148340676028
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 17.14291913170722
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 18.358868704860495
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 17.704897852558325
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 16.374162365913563
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 16.28952718499032
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 17.100169479100703
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 17.48537169374599
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 16.363484034483502
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 18.33476253092114
+        }
+      ]
+    },
+    {
+      "file_id": 210,
+      "name": "IR021_1",
+      "fault": "IR",
+      "size_in": 0.021,
+      "load_hp": 1,
+      "position": null,
+      "rpm": 1774.0,
+      "expected": "BPFI",
+      "predicted": "BPFI",
+      "score_db": 21.751262594752035,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 11.412521844120656,
+          "BPFI": 21.751262594752035,
+          "BSF": 12.720055185860387
+        },
+        "cpw": {
+          "BPFO": 10.236690979471856,
+          "BPFI": 19.875566224923126,
+          "BSF": 5.62903551572963
+        }
+      },
+      "kurtogram_band_hz": [
+        4500.0,
+        6000.0
+      ],
+      "duration_s": 10.129666666666667,
+      "full_ms": 6193.468199999188,
+      "windows": [
+        {
+          "fault": "BPFI",
+          "score_db": 17.617639800238273
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 16.60985696560397
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 17.24156456700537
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 15.469257024158676
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 23.766595969305737
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 22.033969506616646
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 16.64222010963545
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 17.967905317688995
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 17.69859163950965
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 18.03474684212958
+        }
+      ]
+    },
+    {
+      "file_id": 211,
+      "name": "IR021_2",
+      "fault": "IR",
+      "size_in": 0.021,
+      "load_hp": 2,
+      "position": null,
+      "rpm": 1752.0,
+      "expected": "BPFI",
+      "predicted": "BPFI",
+      "score_db": 25.907742866601446,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 14.138136414641279,
+          "BPFI": 25.907742866601446,
+          "BSF": 9.469734783569509
+        },
+        "cpw": {
+          "BPFO": 9.73622587216442,
+          "BPFI": 19.107209521808844,
+          "BSF": 3.350785274826042
+        }
+      },
+      "kurtogram_band_hz": [
+        2000.0,
+        4000.0
+      ],
+      "duration_s": 10.153833333333333,
+      "full_ms": 6467.119299995829,
+      "windows": [
+        {
+          "fault": "BPFI",
+          "score_db": 16.943690354572734
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 17.262681359114254
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 22.33223123853002
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 22.687179306182145
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 16.402810347950076
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 16.50488056430629
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 16.62236161189243
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 22.28500427566009
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 21.81188858311654
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 16.03030442789273
+        }
+      ]
+    },
+    {
+      "file_id": 212,
+      "name": "IR021_3",
+      "fault": "IR",
+      "size_in": 0.021,
+      "load_hp": 3,
+      "position": null,
+      "rpm": 1728.0,
+      "expected": "BPFI",
+      "predicted": "BPFI",
+      "score_db": 25.660093611950348,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 13.557541806062202,
+          "BPFI": 25.660093611950348,
+          "BSF": 13.228267773935627
+        },
+        "cpw": {
+          "BPFO": 8.973994032940118,
+          "BPFI": 18.275639942068793,
+          "BSF": 3.5015295062895797
+        }
+      },
+      "kurtogram_band_hz": [
+        2000.0,
+        4000.0
+      ],
+      "duration_s": 10.165916666666666,
+      "full_ms": 8837.735599998268,
+      "windows": [
+        {
+          "fault": "BPFI",
+          "score_db": 22.11853659106848
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 21.70293748808406
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 15.218386457385362
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 16.89311264962641
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 21.378508340179703
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 14.89048708682494
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 17.026359095765308
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 16.63060351617404
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 14.207233922686667
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 20.876547648635125
+        }
+      ]
+    },
+    {
+      "file_id": 222,
+      "name": "B021_0",
+      "fault": "B",
+      "size_in": 0.021,
+      "load_hp": 0,
+      "position": null,
+      "rpm": 1796.0,
+      "expected": "BSF",
+      "predicted": "BSF",
+      "score_db": 11.821574268646476,
+      "method": "cpw",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 4.787342932935397,
+          "BPFI": 5.713746539782121,
+          "BSF": 7.38920512050607
+        },
+        "cpw": {
+          "BPFO": 3.1287019585754017,
+          "BPFI": 5.362455637977166,
+          "BSF": 11.821574268646476
+        }
+      },
+      "kurtogram_band_hz": [
+        5250.0,
+        6000.0
+      ],
+      "duration_s": 10.165916666666666,
+      "full_ms": 6696.968200005358,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 6.137957684040937
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 15.744665053723342
+        },
+        {
+          "fault": null,
+          "score_db": 6.691672976123115
+        },
+        {
+          "fault": "BSF",
+          "score_db": 11.138363598016072
+        },
+        {
+          "fault": null,
+          "score_db": 9.567650298125837
+        },
+        {
+          "fault": null,
+          "score_db": 10.48881792943547
+        },
+        {
+          "fault": "BSF",
+          "score_db": 12.050114973261937
+        },
+        {
+          "fault": "BSF",
+          "score_db": 11.039695890359168
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 16.875329841250824
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 15.03936459766836
+        }
+      ]
+    },
+    {
+      "file_id": 223,
+      "name": "B021_1",
+      "fault": "B",
+      "size_in": 0.021,
+      "load_hp": 1,
+      "position": null,
+      "rpm": 1774.0,
+      "expected": "BSF",
+      "predicted": null,
+      "score_db": 10.47907001738476,
+      "method": "cpw",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 3.317803269731107,
+          "BPFI": 4.562329247590749,
+          "BSF": 7.100783472628342
+        },
+        "cpw": {
+          "BPFO": 2.219665964317491,
+          "BPFI": 4.6370140684275984,
+          "BSF": 10.47907001738476
+        }
+      },
+      "kurtogram_band_hz": [
+        5250.0,
+        6000.0
+      ],
+      "duration_s": 10.14175,
+      "full_ms": 5941.171799997392,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 10.432800682684338
+        },
+        {
+          "fault": null,
+          "score_db": 8.818012147322793
+        },
+        {
+          "fault": null,
+          "score_db": 5.472176435322266
+        },
+        {
+          "fault": null,
+          "score_db": 9.066808327542443
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 16.16562985704036
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 15.93135700290119
+        },
+        {
+          "fault": null,
+          "score_db": 8.216233420363146
+        },
+        {
+          "fault": null,
+          "score_db": 8.335083844410999
+        },
+        {
+          "fault": "BSF",
+          "score_db": 12.338755898016839
+        },
+        {
+          "fault": "BSF",
+          "score_db": 15.404419539590135
+        }
+      ]
+    },
+    {
+      "file_id": 224,
+      "name": "B021_2",
+      "fault": "B",
+      "size_in": 0.021,
+      "load_hp": 2,
+      "position": null,
+      "rpm": 1754.0,
+      "expected": "BSF",
+      "predicted": null,
+      "score_db": 5.314736423433638,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 4.549388290839659,
+          "BPFI": 5.314736423433638,
+          "BSF": 2.0784327782146526
+        },
+        "cpw": {
+          "BPFO": 1.8642308931293414,
+          "BPFI": 3.4483860796106436,
+          "BSF": 4.964710687216196
+        }
+      },
+      "kurtogram_band_hz": [
+        5250.0,
+        6000.0
+      ],
+      "duration_s": 10.178,
+      "full_ms": 6624.057499997434,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 5.244552073184666
+        },
+        {
+          "fault": null,
+          "score_db": 6.3643777750523425
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 12.925867370757409
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 13.834557538006848
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 11.524075632493808
+        },
+        {
+          "fault": null,
+          "score_db": 9.516092440408467
+        },
+        {
+          "fault": null,
+          "score_db": 9.313104167733327
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 14.236915156846681
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 12.788872119179382
+        },
+        {
+          "fault": null,
+          "score_db": 7.2915483878209315
+        }
+      ]
+    },
+    {
+      "file_id": 225,
+      "name": "B021_3",
+      "fault": "B",
+      "size_in": 0.021,
+      "load_hp": 3,
+      "position": null,
+      "rpm": 1729.0,
+      "expected": "BSF",
+      "predicted": "BPFI",
+      "score_db": 13.056099810984522,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 6.981542444997066,
+          "BPFI": 13.056099810984522,
+          "BSF": 5.328973150602497
+        },
+        "cpw": {
+          "BPFO": 3.589544722036221,
+          "BPFI": 4.174777034263444,
+          "BSF": 1.3253932785987788
+        }
+      },
+      "kurtogram_band_hz": [
+        3500.0,
+        4000.0
+      ],
+      "duration_s": 10.178,
+      "full_ms": 9090.542099998856,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 4.0787204623508835
+        },
+        {
+          "fault": null,
+          "score_db": 5.946737470589111
+        },
+        {
+          "fault": null,
+          "score_db": 5.043445826458985
+        },
+        {
+          "fault": null,
+          "score_db": 5.374896546062038
+        },
+        {
+          "fault": null,
+          "score_db": 4.9751411033510635
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 12.394460344947685
+        },
+        {
+          "fault": null,
+          "score_db": 6.665472449156345
+        },
+        {
+          "fault": null,
+          "score_db": 5.074492047003019
+        },
+        {
+          "fault": null,
+          "score_db": 4.7995114386194615
+        },
+        {
+          "fault": null,
+          "score_db": 6.433488728389986
+        }
+      ]
+    },
+    {
+      "file_id": 234,
+      "name": "OR021@6_0",
+      "fault": "OR",
+      "size_in": 0.021,
+      "load_hp": 0,
+      "position": "@6",
+      "rpm": 1796.0,
+      "expected": "BPFO",
+      "predicted": "BPFO",
+      "score_db": 20.473559326659306,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 20.473559326659306,
+          "BPFI": 13.090362490068118,
+          "BSF": 9.60155967914557
+        },
+        "cpw": {
+          "BPFO": 16.84516555827038,
+          "BPFI": 12.391834550973481,
+          "BSF": 9.57403017066196
+        }
+      },
+      "kurtogram_band_hz": [
+        2000.0,
+        4000.0
+      ],
+      "duration_s": 10.202166666666667,
+      "full_ms": 7078.86210000288,
+      "windows": [
+        {
+          "fault": "BPFO",
+          "score_db": 15.608731054186242
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 16.557678253174785
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 16.533333262508698
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.618075470105254
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 17.40730781253678
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.993738291536939
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.733436379113314
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.688499479480077
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 17.4988382933632
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 19.27565977958264
+        }
+      ]
+    },
+    {
+      "file_id": 235,
+      "name": "OR021@6_1",
+      "fault": "OR",
+      "size_in": 0.021,
+      "load_hp": 1,
+      "position": "@6",
+      "rpm": 1771.0,
+      "expected": "BPFO",
+      "predicted": "BPFO",
+      "score_db": 18.206175194252708,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 18.206175194252708,
+          "BPFI": 14.754017274396466,
+          "BSF": 11.70074501836859
+        },
+        "cpw": {
+          "BPFO": 18.018263058688404,
+          "BPFI": 12.984957468482229,
+          "BSF": 9.430465348119117
+        }
+      },
+      "kurtogram_band_hz": [
+        4000.0,
+        6000.0
+      ],
+      "duration_s": 10.165916666666666,
+      "full_ms": 6543.852099996002,
+      "windows": [
+        {
+          "fault": "BPFO",
+          "score_db": 18.147898650208163
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 17.367154309340222
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 17.601856715013064
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.577400142697849
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.295448935606597
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.762007779931238
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 18.28083540724373
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 16.863443721901092
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.491553071330245
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 17.084209492295525
+        }
+      ]
+    },
+    {
+      "file_id": 236,
+      "name": "OR021@6_2",
+      "fault": "OR",
+      "size_in": 0.021,
+      "load_hp": 2,
+      "position": "@6",
+      "rpm": 1748.0,
+      "expected": "BPFO",
+      "predicted": "BPFO",
+      "score_db": 17.942574104527864,
+      "method": "cpw",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 17.164126824901683,
+          "BPFI": 14.777542540979946,
+          "BSF": 11.666791609135547
+        },
+        "cpw": {
+          "BPFO": 17.942574104527864,
+          "BPFI": 13.549636376684656,
+          "BSF": 10.658675534117746
+        }
+      },
+      "kurtogram_band_hz": [
+        4000.0,
+        6000.0
+      ],
+      "duration_s": 10.190083333333334,
+      "full_ms": 7381.763599994883,
+      "windows": [
+        {
+          "fault": "BPFO",
+          "score_db": 17.098804425610076
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 11.290711383539765
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.258262726365178
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.871278054433413
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.283700607067498
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.962677692013944
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.862136486789211
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.759070669873978
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 17.423999307008934
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.206819626866627
+        }
+      ]
+    },
+    {
+      "file_id": 237,
+      "name": "OR021@6_3",
+      "fault": "OR",
+      "size_in": 0.021,
+      "load_hp": 3,
+      "position": "@6",
+      "rpm": 1721.0,
+      "expected": "BPFO",
+      "predicted": "BPFO",
+      "score_db": 18.371802192183637,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 18.371802192183637,
+          "BPFI": 15.453327806457427,
+          "BSF": 12.473109017180187
+        },
+        "cpw": {
+          "BPFO": 17.94691096676369,
+          "BPFI": 13.210351173268805,
+          "BSF": 9.56875606662211
+        }
+      },
+      "kurtogram_band_hz": [
+        4000.0,
+        6000.0
+      ],
+      "duration_s": 10.165916666666666,
+      "full_ms": 9012.526900005469,
+      "windows": [
+        {
+          "fault": "BPFO",
+          "score_db": 16.861403879285298
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.159188593538556
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 16.08374512801803
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.109578152558488
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.2902632285566
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.75319211422087
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.405414766244707
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.636591294901812
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 17.02383513330428
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 16.837684403680065
+        }
+      ]
+    },
+    {
+      "file_id": 246,
+      "name": "OR021@3_0",
+      "fault": "OR",
+      "size_in": 0.021,
+      "load_hp": 0,
+      "position": "@3",
+      "rpm": 1796.0,
+      "expected": "BPFO",
+      "predicted": "BPFO",
+      "score_db": 21.407978914439127,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 21.407978914439127,
+          "BPFI": 12.84464609775462,
+          "BSF": 9.333559973812653
+        },
+        "cpw": {
+          "BPFO": 15.409532824074939,
+          "BPFI": 6.1967140330853745,
+          "BSF": 4.730192759501509
+        }
+      },
+      "kurtogram_band_hz": [
+        2000.0,
+        4000.0
+      ],
+      "duration_s": 10.14175,
+      "full_ms": 6339.097800002492,
+      "windows": [
+        {
+          "fault": "BPFO",
+          "score_db": 18.17246267638373
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 18.190385612158142
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.654530755864737
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.325652758454888
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.174340504420845
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 16.29957083080775
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.968168661363972
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 16.972246476591003
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 11.338375105992132
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 16.034289454395633
+        }
+      ]
+    },
+    {
+      "file_id": 247,
+      "name": "OR021@3_1",
+      "fault": "OR",
+      "size_in": 0.021,
+      "load_hp": 1,
+      "position": "@3",
+      "rpm": 1771.0,
+      "expected": "BPFO",
+      "predicted": "BPFO",
+      "score_db": 23.709734048989212,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 23.709734048989212,
+          "BPFI": 13.724779525200654,
+          "BSF": 9.663117596083099
+        },
+        "cpw": {
+          "BPFO": 14.9895490718453,
+          "BPFI": 5.0139029473533405,
+          "BSF": 4.339205051405762
+        }
+      },
+      "kurtogram_band_hz": [
+        2000.0,
+        4000.0
+      ],
+      "duration_s": 10.165916666666666,
+      "full_ms": 6856.577700003982,
+      "windows": [
+        {
+          "fault": "BPFO",
+          "score_db": 18.400070302118152
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 17.86059448996307
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 19.143297180567338
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 17.055299548196988
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 17.846974911714366
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 19.101520396657833
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 19.147316821880658
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 19.13866903297155
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.16895125692998
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 19.537225155136046
+        }
+      ]
+    },
+    {
+      "file_id": 248,
+      "name": "OR021@3_2",
+      "fault": "OR",
+      "size_in": 0.021,
+      "load_hp": 2,
+      "position": "@3",
+      "rpm": 1747.0,
+      "expected": "BPFO",
+      "predicted": "BPFO",
+      "score_db": 21.70802067841714,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 21.70802067841714,
+          "BPFI": 11.681195327314441,
+          "BSF": 13.206408903011745
+        },
+        "cpw": {
+          "BPFO": 15.4993483842469,
+          "BPFI": 6.081826161816414,
+          "BSF": 2.963185477892393
+        }
+      },
+      "kurtogram_band_hz": [
+        2250.0,
+        3000.0
+      ],
+      "duration_s": 10.190083333333334,
+      "full_ms": 5943.208800003049,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 10.09826283006175
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 16.655092462016704
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 16.661505976887945
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.990384349209545
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.11096526637784
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.569909233043216
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.203617043919802
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 11.542256965770411
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 16.28825987655415
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.594094486953818
+        }
+      ]
+    },
+    {
+      "file_id": 249,
+      "name": "OR021@3_3",
+      "fault": "OR",
+      "size_in": 0.021,
+      "load_hp": 3,
+      "position": "@3",
+      "rpm": 1719.0,
+      "expected": "BPFO",
+      "predicted": "BPFO",
+      "score_db": 21.95564282851128,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 21.95564282851128,
+          "BPFI": 14.009359752083306,
+          "BSF": 8.730818732484007
+        },
+        "cpw": {
+          "BPFO": 16.13392185157927,
+          "BPFI": 6.12714804430196,
+          "BSF": 3.95995457727094
+        }
+      },
+      "kurtogram_band_hz": [
+        2500.0,
+        3000.0
+      ],
+      "duration_s": 10.178,
+      "full_ms": 8762.278100002732,
+      "windows": [
+        {
+          "fault": "BPFO",
+          "score_db": 14.11536759365208
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 11.97481450501586
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 10.677933869952515
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.25745984069114
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.476963447421742
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.435362928771198
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.644933384471784
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.59362498255365
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.637662362495439
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 15.616795810266828
+        }
+      ]
+    },
+    {
+      "file_id": 258,
+      "name": "OR021@12_0",
+      "fault": "OR",
+      "size_in": 0.021,
+      "load_hp": 0,
+      "position": "@12",
+      "rpm": 1796.0,
+      "expected": "BPFO",
+      "predicted": "BPFO",
+      "score_db": 22.374751423268613,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 22.374751423268613,
+          "BPFI": 20.326007017873636,
+          "BSF": 15.269951464679671
+        },
+        "cpw": {
+          "BPFO": 10.495145483942839,
+          "BPFI": 7.949545219700246,
+          "BSF": 5.734600034696016
+        }
+      },
+      "kurtogram_band_hz": [
+        2000.0,
+        4000.0
+      ],
+      "duration_s": 10.153833333333333,
+      "full_ms": 6334.509299995261,
+      "windows": [
+        {
+          "fault": "BPFO",
+          "score_db": 11.559837462340635
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 11.298450144339485
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 11.681589626718008
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.52473206186966
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.806339279393033
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.083626690218956
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.172162244753046
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 11.651174145774077
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 11.188767300184006
+        },
+        {
+          "fault": null,
+          "score_db": 9.87218714992208
+        }
+      ]
+    },
+    {
+      "file_id": 259,
+      "name": "OR021@12_1",
+      "fault": "OR",
+      "size_in": 0.021,
+      "load_hp": 1,
+      "position": "@12",
+      "rpm": 1771.0,
+      "expected": "BPFO",
+      "predicted": "BPFO",
+      "score_db": 21.52678186287174,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 21.52678186287174,
+          "BPFI": 18.61269971224469,
+          "BSF": 16.009373504273505
+        },
+        "cpw": {
+          "BPFO": 15.777549146842262,
+          "BPFI": 10.204826407541155,
+          "BSF": 8.41024163108483
+        }
+      },
+      "kurtogram_band_hz": [
+        2000.0,
+        4000.0
+      ],
+      "duration_s": 10.202166666666667,
+      "full_ms": 6428.787899996678,
+      "windows": [
+        {
+          "fault": "BPFO",
+          "score_db": 14.194070360020163
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.076605649770652
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.519707490507077
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.05890673736679
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.894905940414592
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 10.999967390651275
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.344235638905632
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 11.205014282833497
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 14.278575706380408
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.914732630788249
+        }
+      ]
+    },
+    {
+      "file_id": 260,
+      "name": "OR021@12_2",
+      "fault": "OR",
+      "size_in": 0.021,
+      "load_hp": 2,
+      "position": "@12",
+      "rpm": 1746.0,
+      "expected": "BPFO",
+      "predicted": "BPFO",
+      "score_db": 20.72522695172925,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 20.72522695172925,
+          "BPFI": 16.57160257077188,
+          "BSF": 13.395443689536904
+        },
+        "cpw": {
+          "BPFO": 13.493085004957122,
+          "BPFI": 9.237133259952572,
+          "BSF": 7.513246951467112
+        }
+      },
+      "kurtogram_band_hz": [
+        2000.0,
+        4000.0
+      ],
+      "duration_s": 10.226333333333333,
+      "full_ms": 5838.991900003748,
+      "windows": [
+        {
+          "fault": "BPFO",
+          "score_db": 11.198268176817173
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 11.046124593023293
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 11.117059017946357
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 11.212139895474483
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 12.597831033961295
+        },
+        {
+          "fault": null,
+          "score_db": 10.419741865465225
+        },
+        {
+          "fault": null,
+          "score_db": 9.86344592220646
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 10.952571953934749
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 11.447099422000829
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 11.52052329279501
+        }
+      ]
+    },
+    {
+      "file_id": 261,
+      "name": "OR021@12_3",
+      "fault": "OR",
+      "size_in": 0.021,
+      "load_hp": 3,
+      "position": "@12",
+      "rpm": 1718.0,
+      "expected": "BPFO",
+      "predicted": "BPFO",
+      "score_db": 19.37566620251084,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 19.37566620251084,
+          "BPFI": 14.756744170677873,
+          "BSF": 11.474513520263912
+        },
+        "cpw": {
+          "BPFO": 15.659292294556044,
+          "BPFI": 10.28154556319405,
+          "BSF": 8.25388315386309
+        }
+      },
+      "kurtogram_band_hz": [
+        2000.0,
+        4000.0
+      ],
+      "duration_s": 10.14175,
+      "full_ms": 6675.18569999811,
+      "windows": [
+        {
+          "fault": "BPFO",
+          "score_db": 11.20494489578163
+        },
+        {
+          "fault": null,
+          "score_db": 9.84832102086349
+        },
+        {
+          "fault": null,
+          "score_db": 9.0179049791372
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 11.816965970458437
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 13.392601482458483
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 10.638781756751172
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 11.709351606254037
+        },
+        {
+          "fault": null,
+          "score_db": 9.551125000855139
+        },
+        {
+          "fault": null,
+          "score_db": 10.491732937966955
+        },
+        {
+          "fault": "BPFO",
+          "score_db": 10.529300148451503
+        }
+      ]
+    },
+    {
+      "file_id": 3001,
+      "name": "IR028_0",
+      "fault": "IR",
+      "size_in": 0.028,
+      "load_hp": 0,
+      "position": null,
+      "rpm": 1797.0,
+      "expected": "BPFI",
+      "predicted": null,
+      "score_db": 4.519446603019726,
+      "method": "cpw",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 2.383814148464536,
+          "BPFI": 2.18729575108845,
+          "BSF": 3.8078824035556815
+        },
+        "cpw": {
+          "BPFO": 4.519446603019726,
+          "BPFI": 3.611488381893423,
+          "BSF": 1.5060198108483602
+        }
+      },
+      "kurtogram_band_hz": [
+        5250.0,
+        6000.0
+      ],
+      "duration_s": 10.06675,
+      "full_ms": 4961.191899994446,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 5.985727428231994
+        },
+        {
+          "fault": null,
+          "score_db": 8.511860951218386
+        },
+        {
+          "fault": null,
+          "score_db": 5.130009144799133
+        },
+        {
+          "fault": null,
+          "score_db": 7.532022676624112
+        },
+        {
+          "fault": null,
+          "score_db": 7.380413795996195
+        },
+        {
+          "fault": null,
+          "score_db": 6.718983440617626
+        },
+        {
+          "fault": null,
+          "score_db": 8.008761680302724
+        },
+        {
+          "fault": null,
+          "score_db": 6.965990534467707
+        },
+        {
+          "fault": null,
+          "score_db": 7.178233053155674
+        },
+        {
+          "fault": null,
+          "score_db": 7.321181603780178
+        }
+      ]
+    },
+    {
+      "file_id": 3002,
+      "name": "IR028_1",
+      "fault": "IR",
+      "size_in": 0.028,
+      "load_hp": 1,
+      "position": null,
+      "rpm": 1772.0,
+      "expected": "BPFI",
+      "predicted": null,
+      "score_db": 3.1312147929781444,
+      "method": "cpw",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 2.0719927285046347,
+          "BPFI": 2.8463958530212103,
+          "BSF": 2.889070964199483
+        },
+        "cpw": {
+          "BPFO": 2.335468737221658,
+          "BPFI": 3.1312147929781444,
+          "BSF": 1.3035446922569878
+        }
+      },
+      "kurtogram_band_hz": [
+        5250.0,
+        6000.0
+      ],
+      "duration_s": 10.112583333333333,
+      "full_ms": 5191.8048999941675,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 7.192131698300502
+        },
+        {
+          "fault": null,
+          "score_db": 7.084549887914381
+        },
+        {
+          "fault": null,
+          "score_db": 8.474982691451833
+        },
+        {
+          "fault": null,
+          "score_db": 6.390816821122959
+        },
+        {
+          "fault": null,
+          "score_db": 6.031157495100373
+        },
+        {
+          "fault": null,
+          "score_db": 6.615690153105884
+        },
+        {
+          "fault": null,
+          "score_db": 6.19215406932232
+        },
+        {
+          "fault": null,
+          "score_db": 8.817651470812734
+        },
+        {
+          "fault": null,
+          "score_db": 6.6516079598020195
+        },
+        {
+          "fault": null,
+          "score_db": 5.580926398072415
+        }
+      ]
+    },
+    {
+      "file_id": 3003,
+      "name": "IR028_2",
+      "fault": "IR",
+      "size_in": 0.028,
+      "load_hp": 2,
+      "position": null,
+      "rpm": 1750.0,
+      "expected": "BPFI",
+      "predicted": null,
+      "score_db": 3.927511434996203,
+      "method": "kurtogram",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 3.927511434996203,
+          "BPFI": 3.288940276995248,
+          "BSF": 1.2436547568358272
+        },
+        "cpw": {
+          "BPFO": 2.651855713297201,
+          "BPFI": 2.6345531526250276,
+          "BSF": 1.588751117892296
+        }
+      },
+      "kurtogram_band_hz": [
+        4000.0,
+        6000.0
+      ],
+      "duration_s": 10.112583333333333,
+      "full_ms": 4734.672399994452,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 7.960026105510509
+        },
+        {
+          "fault": null,
+          "score_db": 6.3799616445016945
+        },
+        {
+          "fault": null,
+          "score_db": 5.271944677898375
+        },
+        {
+          "fault": null,
+          "score_db": 4.086985298357524
+        },
+        {
+          "fault": null,
+          "score_db": 4.559179598210602
+        },
+        {
+          "fault": null,
+          "score_db": 5.083665259333477
+        },
+        {
+          "fault": null,
+          "score_db": 5.493741283230086
+        },
+        {
+          "fault": null,
+          "score_db": 4.517681548539528
+        },
+        {
+          "fault": null,
+          "score_db": 5.972733443439962
+        },
+        {
+          "fault": null,
+          "score_db": 5.548019048884671
+        }
+      ]
+    },
+    {
+      "file_id": 3004,
+      "name": "IR028_3",
+      "fault": "IR",
+      "size_in": 0.028,
+      "load_hp": 3,
+      "position": null,
+      "rpm": 1730.0,
+      "expected": "BPFI",
+      "predicted": null,
+      "score_db": 5.604081577538879,
+      "method": "cpw",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 2.379228358092492,
+          "BPFI": 4.245712501413749,
+          "BSF": 2.280444488316343
+        },
+        "cpw": {
+          "BPFO": 5.604081577538879,
+          "BPFI": 2.723627268644352,
+          "BSF": 2.0866563093583945
+        }
+      },
+      "kurtogram_band_hz": [
+        5500.0,
+        6000.0
+      ],
+      "duration_s": 10.127916666666666,
+      "full_ms": 4450.708099997428,
+      "windows": [
+        {
+          "fault": "BPFI",
+          "score_db": 18.389040728229375
+        },
+        {
+          "fault": null,
+          "score_db": 7.926684677410902
+        },
+        {
+          "fault": null,
+          "score_db": 7.635222828508616
+        },
+        {
+          "fault": null,
+          "score_db": 7.294718456576554
+        },
+        {
+          "fault": null,
+          "score_db": 8.172322117551984
+        },
+        {
+          "fault": null,
+          "score_db": 6.256190123406627
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 19.91264501183528
+        },
+        {
+          "fault": "BPFI",
+          "score_db": 19.875399512708597
+        },
+        {
+          "fault": null,
+          "score_db": 6.897418293909863
+        },
+        {
+          "fault": null,
+          "score_db": 7.373087935350206
+        }
+      ]
+    },
+    {
+      "file_id": 3005,
+      "name": "B028_0",
+      "fault": "B",
+      "size_in": 0.028,
+      "load_hp": 0,
+      "position": null,
+      "rpm": 1797.0,
+      "expected": "BSF",
+      "predicted": "BSF",
+      "score_db": 13.375024847536885,
+      "method": "cpw",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 2.120627736210229,
+          "BPFI": 2.1037875700850277,
+          "BSF": 4.7539681118825445
+        },
+        "cpw": {
+          "BPFO": 5.682051293387709,
+          "BPFI": 3.948340091754041,
+          "BSF": 13.375024847536885
+        }
+      },
+      "kurtogram_band_hz": [
+        5250.0,
+        6000.0
+      ],
+      "duration_s": 10.06675,
+      "full_ms": 4514.403200002562,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 10.409880836602358
+        },
+        {
+          "fault": "BSF",
+          "score_db": 11.087922243998367
+        },
+        {
+          "fault": "BSF",
+          "score_db": 10.876118170246361
+        },
+        {
+          "fault": null,
+          "score_db": 10.235573143124832
+        },
+        {
+          "fault": "BSF",
+          "score_db": 11.21146973574523
+        },
+        {
+          "fault": "BSF",
+          "score_db": 11.755472124409497
+        },
+        {
+          "fault": null,
+          "score_db": 10.466258224516869
+        },
+        {
+          "fault": null,
+          "score_db": 10.339611437968781
+        },
+        {
+          "fault": "BSF",
+          "score_db": 11.025942895796383
+        },
+        {
+          "fault": "BSF",
+          "score_db": 11.74335571938758
+        }
+      ]
+    },
+    {
+      "file_id": 3006,
+      "name": "B028_1",
+      "fault": "B",
+      "size_in": 0.028,
+      "load_hp": 1,
+      "position": null,
+      "rpm": 1772.0,
+      "expected": "BSF",
+      "predicted": "BSF",
+      "score_db": 13.97760173796135,
+      "method": "cpw",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 2.0762857499570355,
+          "BPFI": 2.037951525254287,
+          "BSF": 4.827803410142774
+        },
+        "cpw": {
+          "BPFO": 5.115462108347007,
+          "BPFI": 4.206242896757152,
+          "BSF": 13.97760173796135
+        }
+      },
+      "kurtogram_band_hz": [
+        5250.0,
+        6000.0
+      ],
+      "duration_s": 10.112583333333333,
+      "full_ms": 4304.1780999992625,
+      "windows": [
+        {
+          "fault": "BSF",
+          "score_db": 12.192614656043732
+        },
+        {
+          "fault": "BSF",
+          "score_db": 15.749480669899318
+        },
+        {
+          "fault": "BSF",
+          "score_db": 11.064338454995827
+        },
+        {
+          "fault": null,
+          "score_db": 9.533262524667345
+        },
+        {
+          "fault": "BSF",
+          "score_db": 11.118165230261997
+        },
+        {
+          "fault": "BSF",
+          "score_db": 11.011053780182753
+        },
+        {
+          "fault": "BSF",
+          "score_db": 11.597234626960311
+        },
+        {
+          "fault": "BSF",
+          "score_db": 12.02757074385075
+        },
+        {
+          "fault": "BSF",
+          "score_db": 12.331697825900527
+        },
+        {
+          "fault": "BSF",
+          "score_db": 10.635188590796105
+        }
+      ]
+    },
+    {
+      "file_id": 3007,
+      "name": "B028_2",
+      "fault": "B",
+      "size_in": 0.028,
+      "load_hp": 2,
+      "position": null,
+      "rpm": 1750.0,
+      "expected": "BSF",
+      "predicted": "BSF",
+      "score_db": 13.645651910911694,
+      "method": "cpw",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 3.0029770494651027,
+          "BPFI": 1.7222069165950589,
+          "BSF": 3.1947567823987297
+        },
+        "cpw": {
+          "BPFO": 4.706123079717684,
+          "BPFI": 4.238872346830072,
+          "BSF": 13.645651910911694
+        }
+      },
+      "kurtogram_band_hz": [
+        5250.0,
+        6000.0
+      ],
+      "duration_s": 10.082,
+      "full_ms": 2154.9153000014485,
+      "windows": [
+        {
+          "fault": "BSF",
+          "score_db": 12.14757831633504
+        },
+        {
+          "fault": "BSF",
+          "score_db": 10.982910970045438
+        },
+        {
+          "fault": "BSF",
+          "score_db": 11.168712391221696
+        },
+        {
+          "fault": "BSF",
+          "score_db": 12.606111370308877
+        },
+        {
+          "fault": "BSF",
+          "score_db": 15.28978204299342
+        },
+        {
+          "fault": "BSF",
+          "score_db": 13.715935419442761
+        },
+        {
+          "fault": "BSF",
+          "score_db": 11.742047129179833
+        },
+        {
+          "fault": "BSF",
+          "score_db": 11.738716172699938
+        },
+        {
+          "fault": "BSF",
+          "score_db": 11.050855282200711
+        },
+        {
+          "fault": null,
+          "score_db": 10.273855035717812
+        }
+      ]
+    },
+    {
+      "file_id": 3008,
+      "name": "B028_3",
+      "fault": "B",
+      "size_in": 0.028,
+      "load_hp": 3,
+      "position": null,
+      "rpm": 1730.0,
+      "expected": "BSF",
+      "predicted": "BSF",
+      "score_db": 12.682624862896077,
+      "method": "cpw",
+      "family_scores_db": {
+        "kurtogram": {
+          "BPFO": 4.281357698893224,
+          "BPFI": 3.3822947797368412,
+          "BSF": 5.444445316665206
+        },
+        "cpw": {
+          "BPFO": 5.652014995440958,
+          "BPFI": 6.131044331323341,
+          "BSF": 12.682624862896077
+        }
+      },
+      "kurtogram_band_hz": [
+        5500.0,
+        6000.0
+      ],
+      "duration_s": 10.082,
+      "full_ms": 2855.889300000854,
+      "windows": [
+        {
+          "fault": null,
+          "score_db": 9.36503231400441
+        },
+        {
+          "fault": null,
+          "score_db": 9.863073227424799
+        },
+        {
+          "fault": "BSF",
+          "score_db": 11.520359820742415
+        },
+        {
+          "fault": null,
+          "score_db": 10.172773922326918
+        },
+        {
+          "fault": null,
+          "score_db": 9.843431597514538
+        },
+        {
+          "fault": "BSF",
+          "score_db": 10.710269689426571
+        },
+        {
+          "fault": "BSF",
+          "score_db": 11.062847431634376
+        },
+        {
+          "fault": null,
+          "score_db": 10.138834231056382
+        },
+        {
+          "fault": null,
+          "score_db": 9.826905324528244
+        },
+        {
+          "fault": null,
+          "score_db": 9.603855959545822
+        }
+      ]
+    }
+  ]
+}

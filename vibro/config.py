@@ -43,3 +43,12 @@ class AcquisitionConfig:
 MQTT = MqttConfig()
 INFLUX = InfluxConfig()
 ACQUISITION = AcquisitionConfig()
+
+
+@dataclass(frozen=True)
+class DataConfig:
+    # Jeux de donnees publics telecharges (CWRU, IMS) et caches de features.
+    root: str = _env("VIBRO_DATA", "data")
+
+
+DATA = DataConfig()
