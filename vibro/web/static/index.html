@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vibro : surveillance vibratoire des roulements</title>
+  <link rel="stylesheet" href="/static/fonts/fonts.css">
+  <link rel="stylesheet" href="/static/css/app.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23161b20'/%3E%3Cpath d='M2 13h12M4 13V8M6.7 13V3M9.3 13V9M12 13V5' stroke='%23338ced' stroke-width='1.6'/%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <svg viewBox="0 0 28 28" aria-hidden="true" class="brand-mark">
+        <path d="M3 23h22" class="axis"/>
+        <path d="M6.5 23V14M11 23V4M15.5 23V16M20 23V9" class="comb"/>
+        <path d="M24 23V19" class="comb faint"/>
+      </svg>
+      <div class="brand-text">
+        <strong>Vibro</strong>
+        <span>Surveillance vibratoire des roulements</span>
+      </div>
+    </div>
+    <div class="replay" role="group" aria-label="Instant d'observation">
+      <label for="test-select" class="replay-label">Banc d'essai</label>
+      <select id="test-select"></select>
+      <button id="play" type="button" class="icon-btn" aria-label="Rejouer l'essai" aria-pressed="false">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path class="play" d="M4.5 3l8.5 5-8.5 5z"/><path class="pause" d="M4 3h3v10H4zM9 3h3v10H9z"/></svg>
+      </button>
+      <div class="scrubber">
+        <svg id="scrub-strip" class="scrub-strip" aria-hidden="true"></svg>
+        <input type="range" id="clock" min="0" max="0" value="0" aria-label="Instant d'observation">
+      </div>
+      <output id="clock-label" for="clock" class="clock-label"></output>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="fleet" aria-labelledby="fleet-title">
+      <h2 id="fleet-title">Parc surveillé</h2>
+      <ul id="fleet-list" class="fleet-list"></ul>
+      <p class="fleet-note" id="fleet-note"></p>
+    </aside>
+
+    <main>
+      <nav class="tabs" role="tablist" aria-label="Vues">
+        <button role="tab" id="tab-monitor" aria-controls="view-monitor" aria-selected="true" data-view="monitor">Surveillance</button>
+        <button role="tab" id="tab-diagnosis" aria-controls="view-diagnosis" aria-selected="false" data-view="diagnosis" tabindex="-1">Diagnostic</button>
+        <button role="tab" id="tab-validation" aria-controls="view-validation" aria-selected="false" data-view="validation" tabindex="-1">Validation</button>
+        <button role="tab" id="tab-mcp" aria-controls="view-mcp" aria-selected="false" data-view="mcp" tabindex="-1">Outils MCP</button>
+      </nav>
+
+      <section id="view-monitor" class="view" role="tabpanel" aria-labelledby="tab-monitor">
+        <div class="asset-head" id="monitor-head"></div>
+        <div class="panel history-panel">
+          <div class="panel-title">
+            <h3>Historique de l'équipement</h3>
+            <p>Quatre lectures sur le même axe de temps, un instantané toutes les 10 minutes : le niveau monte, la signature d'un défaut émerge, l'anomalie se confirme, le stade progresse.</p>
+          </div>
+          <svg id="chart-history" class="chart chart-history" role="img" aria-label="Historique du niveau global, des signatures de défaut, du score d'anomalie et du stade"></svg>
+          <div class="history-legends">
+            <ul class="legend" id="history-legend"></ul>
+            <div class="ramp-legend" id="signature-legend"></div>
+          </div>
+        </div>
+        <details class="panel table-view">
+          <summary>Dernières mesures en tableau</summary>
+          <div id="monitor-table"></div>
+        </details>
+      </section>
+
+      <section id="view-diagnosis" class="view" role="tabpanel" aria-labelledby="tab-diagnosis" hidden>
+        <div class="asset-head" id="diagnosis-head"></div>
+        <div class="panel">
+          <div class="panel-title with-control">
+            <div>
+              <h3>Spectre d'enveloppe au carré</h3>
+              <p id="ses-caption"></p>
+            </div>
+            <div class="segmented" role="radiogroup" aria-label="Méthode de démodulation">
+              <button type="button" role="radio" data-method="kurtogram" aria-checked="false">Kurtogramme</button>
+              <button type="button" role="radio" data-method="cpw" aria-checked="false">Blanchiment cepstral</button>
+            </div>
+          </div>
+          <svg id="chart-ses" class="chart chart-tall" role="img" aria-label="Spectre d'enveloppe"></svg>
+          <ul class="legend" id="ses-legend"></ul>
+        </div>
+        <div class="split">
+          <div class="panel">
+            <div class="panel-title">
+              <h3>Kurtogramme</h3>
+              <p id="kurtogram-caption">Kurtosis spectral par bande de fréquence ; la bande encadrée est celle qui a été démodulée</p>
+            </div>
+            <svg id="chart-kurtogram" class="chart chart-small" role="img" aria-label="Kurtogramme"></svg>
+            <div class="ramp-legend" id="kurtogram-legend"></div>
+          </div>
+          <div class="panel">
+            <div class="panel-title">
+              <h3>Chocs dans la bande démodulée</h3>
+              <p id="wave-caption"></p>
+            </div>
+            <svg id="chart-wave" class="chart chart-small" role="img" aria-label="Signal filtré et enveloppe sur 100 ms"></svg>
+          </div>
+        </div>
+        <div class="split">
+          <div class="panel" id="evidence-panel"></div>
+          <div class="panel" id="report-panel">
+            <div class="panel-title with-control">
+              <div>
+                <h3>Rapport d'intervention</h3>
+                <p>Généré à partir du diagnostic et de la surveillance</p>
+              </div>
+              <button type="button" class="btn" id="report-download">Télécharger le rapport</button>
+            </div>
+            <div id="report-text" class="report"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="view-validation" class="view" role="tabpanel" aria-labelledby="tab-validation" hidden>
+        <div id="validation-root"></div>
+      </section>
+
+      <section id="view-mcp" class="view" role="tabpanel" aria-labelledby="tab-mcp" hidden>
+        <div class="mcp-intro">
+          <h2>Les outils que voit un assistant</h2>
+          <p>Le serveur MCP du dépôt expose ces calculs à n'importe quel assistant compatible : Claude Desktop, un IDE ou un agent maison. Le modèle choisit l'outil et explique le résultat ; le calcul reste déterministe et local. Cette page interroge le serveur par une vraie session MCP sur stdio.</p>
+        </div>
+        <div class="mcp-grid">
+          <div class="panel mcp-list-panel"><ul id="mcp-tools" class="mcp-tools"></ul></div>
+          <div class="panel" id="mcp-detail"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="tooltip" class="tooltip" role="status" hidden></div>
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>
