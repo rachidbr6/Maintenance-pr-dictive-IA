@@ -17,7 +17,7 @@ Un capteur à 25 600 Hz produit 25 600 valeurs par seconde. Sur 18 équipements,
 La passerelle :
 
 1. accumule une fenêtre de 1 s en mémoire ;
-2. calcule RMS, kurtosis, facteur de crête, amplitude crête-à-crête, niveaux d'enveloppe aux fréquences BPFO et BPFI ;
+2. calcule RMS, kurtosis, facteur de crête, amplitude crête à crête, et l'émergence des familles BPFO, BPFI et 2×BSF dans le spectre d'enveloppe du signal blanchi (`vibro.signal.extract_features`) ;
 3. publie un message JSON d'une dizaine de champs ;
 4. conserve le bloc brut dans un tampon circulaire, exporté uniquement sur demande.
 
@@ -43,12 +43,16 @@ Schéma InfluxDB :
 
 - measurement : `vibration_features`
 - tags : `asset`, `bearing`
-- fields : `rms`, `kurtosis`, `crest_factor`, `peak_to_peak`, `bpfo_level`, `bpfi_level`, `temperature`, `shaft_speed_hz`
+- fields : `rms`, `kurtosis`, `crest_factor`, `peak_to_peak`, `bpfo_level`, `bpfi_level`, `bsf_level`, `temperature`, `shaft_speed_hz`
 - précision : milliseconde
 
 Les tags sont indexés, les fields non : mettre l'identifiant d'équipement en tag est ce qui rend les requêtes par machine efficaces. Mettre une valeur continue en tag serait l'erreur symétrique (explosion de la cardinalité des séries).
 
-## Restitution Power BI
+## Détection en ligne
+
+Le collecteur (`python -m vibro.ingestion.collector models/K201.joblib`) écrit chaque fenêtre dans InfluxDB puis la score avec le modèle de la machine, appris par `scripts/train_detector.py` sur des fenêtres saines (un export des premières semaines validé par le service maintenance, ou des fenêtres simulées pour la démonstration). L'alarme exige trois fenêtres anormales sur les quatre dernières et n'est émise qu'à son déclenchement, équipement par équipement.
+
+## Restitution Power BI (pilote du stage)
 
 Connexion à InfluxDB via connecteur ODBC. Le rapport expose :
 
