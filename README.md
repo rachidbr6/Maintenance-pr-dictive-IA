@@ -54,35 +54,30 @@ Le niveau global classe la machine en bon état ; le spectre d'enveloppe nomme l
 ## Architecture
 
 ```mermaid
-flowchart LR
-    subgraph T["Terrain"]
-        A1[Accéléromètre<br/>piézoélectrique]
-        A2[Thermocouple K]
-    end
-    subgraph E["Passerelle edge"]
-        B1[Fenêtres de 1 s<br/>+ indicateurs]
+flowchart TB
+    subgraph T["Terrain et passerelle edge"]
+        direction LR
+        A1[Accéléromètres<br/>thermocouples] --> B1[Fenêtres de 1 s<br/>indicateurs calculés]
     end
     subgraph TR["Transport et stockage"]
-        C1[Broker MQTT<br/>Mosquitto]
-        C2[(InfluxDB)]
+        direction LR
+        C1[Broker MQTT<br/>Mosquitto] --> C2[(InfluxDB)]
     end
     subgraph N1["Niveau 1 : surveillance continue"]
-        D1[Isolation Forest<br/>un modèle par machine]
-        D2[Alarme confirmée<br/>3 fenêtres sur 4]
+        direction LR
+        D1[Isolation Forest<br/>un modèle par machine] --> D2[Alarme confirmée<br/>3 fenêtres sur 4]
     end
     subgraph N2["Niveau 2 : diagnostic sur alarme"]
-        E1[Kurtogramme, blanchiment cepstral<br/>spectre d'enveloppe au carré]
-        E2[Verdict BPFO / BPFI / 2×BSF<br/>stade 0 à 4, rapport]
+        direction LR
+        E1[Kurtogramme<br/>blanchiment cepstral<br/>enveloppe au carré] --> E2[Famille de défaut<br/>stade 0 à 4<br/>rapport]
     end
     subgraph U["Restitution"]
-        F1[Console web]
-        F2[Serveur MCP<br/>assistant IA]
+        direction LR
+        F1[Console web] ~~~ F2[Serveur MCP<br/>assistant IA]
     end
 
-    A1 & A2 --> B1 --> C1 --> C2 --> D1 --> D2
-    D2 -- bloc brut à la demande --> E1 --> E2
-    E2 --> F1
-    E2 --> F2
+    T -- indicateurs seulement --> TR --> N1
+    N1 -- bloc brut à la demande --> N2 --> U
 ```
 
 **Deux niveaux volontairement séparés.** Le niveau 1 tourne en continu sur toutes les machines et répond à « quelque chose a-t-il changé ? ». Le niveau 2 ne se déclenche que sur alarme et répond à « quoi exactement, et à quel point ? ». Faire tourner l'analyse d'enveloppe en continu sur tout le parc serait coûteux et presque toujours inutile.
